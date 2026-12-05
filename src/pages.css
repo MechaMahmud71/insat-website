@@ -1,0 +1,114 @@
+
+/* ---- shared by the inner pages ---- */
+.more { margin-top: 32px; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--text-2); padding-top: 28px; }
+.crumbs a { color: var(--text-2); text-decoration: none; }
+.crumbs a:hover { color: var(--gold); }
+.crumbs span[aria-hidden] { color: var(--outline); }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer nav a { color: var(--text-2); text-decoration: none; }
+footer nav a:hover { color: var(--gold); }
+footer .credits { width: 100%; }
+
+/* popular surahs on home */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.chips a {
+  display: inline-flex; align-items: baseline; gap: 10px; text-decoration: none; color: var(--text);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; font-weight: 500;
+}
+.chips a:hover { border-color: var(--gold); }
+.chips a .ar { font: 18px/1 var(--quran); color: var(--gold); }
+
+/* ---- surah page ---- */
+.surah-head { padding-block: 28px 40px; display: grid; grid-template-columns: 1fr auto; gap: 24px 40px; align-items: end; }
+.surah-head > * { min-width: 0; }
+.surah-head h1 { font-size: clamp(36px, 5.4vw, 60px); margin-block: 14px 8px; }
+.surah-head .meaning { font-size: 20px; color: var(--text-2); }
+.surah-head .bn-name { font: 600 20px/1.4 var(--bangla); color: var(--text); margin-top: 6px; }
+.surah-head .ar-name { font: clamp(48px, 8vw, 84px)/1.2 var(--quran); color: var(--gold); direction: rtl; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.meta span { font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--raised); color: var(--text); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .surah-head { grid-template-columns: 1fr; } .surah-head .ar-name { order: -1; } }
+
+.intro { display: grid; gap: 12px; max-width: 70ch; color: var(--text-2); padding-bottom: 32px; }
+.intro .bn { font-family: var(--bangla); }
+.intro b { color: var(--text); font-weight: 600; }
+
+.reader-bar {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 61px); z-index: 4;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  padding-block: 10px; background: var(--ground); border-bottom: 1px solid var(--line);
+}
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
+.seg button {
+  font: 500 13px/1 var(--body); color: var(--text-2); background: transparent; border: 0;
+  padding: 8px 14px; border-radius: 999px; cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--gold); color: var(--on-gold); }
+.reader-bar small { color: var(--text-2); font-size: 13px; }
+
+.basmala { text-align: center; font: 34px/2 var(--quran); color: var(--text); padding-block: 28px 8px; direction: rtl; }
+.ayahs { list-style: none; margin: 0; padding: 0; }
+.ayah { display: grid; gap: 14px; padding-block: 28px; border-bottom: 1px solid var(--line); scroll-margin-top: 140px; }
+.ayah:target { background: linear-gradient(90deg, var(--glow), transparent 70%); }
+.ayah .ref {
+  justify-self: start; font: 600 12px/1 var(--body); color: var(--gold); text-decoration: none;
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-variant-numeric: tabular-nums;
+}
+.ayah .ar { direction: rtl; text-align: right; font: clamp(24px, 3.4vw, 32px)/2.25 var(--quran); color: var(--text); margin: 0; }
+.ayah .en { color: var(--text-2); max-width: 70ch; }
+.ayah .bn { color: var(--text-2); font: 17px/1.75 var(--bangla); max-width: 70ch; }
+body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
+
+.app-cta {
+  margin-block: 40px; display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 24px;
+}
+.app-cta > * { min-width: 0; }
+.app-cta svg { width: 48px; height: 48px; }
+.app-cta h2 { font-size: 22px; margin: 0 0 4px; }
+.app-cta p { color: var(--text-2); font-size: 15px; }
+@media (max-width: 640px) { .app-cta { grid-template-columns: 1fr; } }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding-block: 40px 72px; }
+.pager a { display: grid; gap: 4px; text-decoration: none; color: var(--text); padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r); }
+.pager a:hover { border-color: var(--gold); }
+.pager a small { color: var(--text-2); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; }
+.pager a b { font: 600 19px/1.3 var(--display); }
+.pager a.next { text-align: right; grid-column: 2; }
+
+/* ---- surah index ---- */
+.index-head { padding-block: 28px 24px; display: grid; gap: 14px; }
+.index-head h1 { font-size: clamp(36px, 5.4vw, 60px); }
+.search { width: 100%; max-width: 520px; font: 16px var(--body); color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 14px 20px; }
+.search:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+.grid { list-style: none; margin: 0; padding: 0 0 80px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.grid a {
+  display: grid; grid-template-columns: 44px 1fr auto; gap: 4px 14px; align-items: center; height: 100%;
+  text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+}
+.grid a:hover { border-color: var(--gold); }
+.grid .n { grid-row: span 2; width: 40px; height: 40px; border-radius: 10px; background: var(--raised); display: grid; place-items: center; font: 600 14px/1 var(--body); color: var(--gold); font-variant-numeric: tabular-nums; }
+.grid b { font: 600 16px/1.3 var(--display); min-width: 0; }
+.grid small { color: var(--text-2); font-size: 12px; grid-column: 2; min-width: 0; }
+.grid .ar { grid-row: 1 / span 2; grid-column: 3; font: 22px/1.4 var(--quran); color: var(--gold); direction: rtl; }
+.grid .bn { font-family: var(--bangla); }
+.empty { color: var(--text-2); padding-bottom: 80px; }
+
+/* ---- privacy ---- */
+.prose { max-width: 72ch; padding-block: 28px 88px; }
+.prose h1 { font-size: clamp(36px, 5.4vw, 56px); margin-block: 14px 10px; }
+.prose h2 { font-size: 26px; margin-block: 44px 12px; }
+.prose h3 { font-size: 19px; margin-block: 24px 8px; }
+.prose p, .prose li { color: var(--text-2); }
+.prose p + p { margin-top: 12px; }
+.prose ul { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0 0; }
+.prose li b, .prose p b { color: var(--text); font-weight: 600; }
+.prose .updated { color: var(--outline); font-size: 14px; }
+.prose .summary { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 22px 24px; margin-top: 28px; }
+.prose .summary ul { margin-top: 8px; }
+.prose code { font-size: .9em; }
+.table-wrap { overflow-x: auto; margin-top: 14px; }
+.prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
+.prose th { color: var(--text); font-weight: 600; }
