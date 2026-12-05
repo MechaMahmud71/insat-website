@@ -35,6 +35,7 @@ APP_STORE_URL = ""                       # App Store link, once the app is live
 GOOGLE_SITE_VERIFICATION = ""            # from Google Search Console, if you verify with a meta tag
 BING_SITE_VERIFICATION = ""              # from Bing Webmaster Tools
 UPDATED = date(2026, 12, 5)              # the privacy policy's date
+ACCURACY_TESTED = date(2026, 12, 5)      # when the accuracy figures on the home page were measured
 INDEXNOW_KEY = "4a03a9a3410c0f70fe489e72ab031caf"  # proves to IndexNow (Bing, Yandex…) that pings come from this site
 
 HERE = Path(__file__).resolve().parent
@@ -353,7 +354,8 @@ def home_page(surahs) -> dict:
         s = by_n[n]
         chips.append(f'<a href="{{{{link:surah/{s["slug"]}}}}}">Surah {html.escape(s["en"])} <span class="ar" lang="ar">{s["ar"]}</span></a>')
     chips.append("</div>")
-    body = (SRC / "home.html").read_text(encoding="utf-8").replace("{{popular}}", "\n".join(chips))
+    body = ((SRC / "home.html").read_text(encoding="utf-8").replace("{{popular}}", "\n".join(chips))
+            .replace("{{tested}}", ACCURACY_TESTED.strftime("%-d %B %Y")))
     faqs = [(strip_tags(q), strip_tags(a)) for q, a in
             re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", body, re.S)]
     description = ("Insat names the surah and ayah being recited, in a Reel, a Short, a mosque or on TV. "
@@ -697,6 +699,8 @@ def llms_txt(surahs) -> str:
         "- Price: free; no ads, no subscription, no in-app purchases",
         "- Android hears sound from other apps (Reels, Shorts) and the microphone; iPhone uses the microphone",
         "- Recognition runs on the phone; audio is never recorded or uploaded; works offline",
+        f"- Accuracy (tested {ACCURACY_TESTED.isoformat()}, 150 short clips from 7 professional reciters): "
+        "named the right ayah in 131/150 (87%) clean and 129/150 (86%) with Reel-like noise; 0 wrong ayahs named",
         "- Interface languages: English, Bangla, Arabic",
         "- Translations: Saheeh International (English), Muhiuddin Khan (Bangla)",
         f"- Contact: {CONTACT_EMAIL}",

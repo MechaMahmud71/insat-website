@@ -50,6 +50,20 @@
     </div>
   </section>
 
+  <section class="band" id="accuracy">
+    <div class="wrap">
+      <span class="eyebrow">Accuracy</span>
+      <h2>It names the right ayah, or it stays quiet</h2>
+      <p class="lede">We tested Insat's recognition on 150 short clips from professional reciters. When it isn't sure, it says nothing rather than guess, so in our tests it never named a wrong ayah.</p>
+      <div class="stats-row">
+        <div class="stat"><b>131<span>/150</span></b><p>clips named correctly from clean recordings (87%)</p></div>
+        <div class="stat"><b>129<span>/150</span></b><p>named correctly with echo, crowd noise and phone compression added, like a Reel (86%)</p></div>
+        <div class="stat"><b>0</b><p>wrong ayahs named, in either test. Six clips of ordinary speech were never mistaken for an ayah.</p></div>
+      </div>
+      <p class="method">How we tested: each clip is a few seconds from the middle or start of an ayah, from seven reciters: Abdul Basit, Mishary Alafasy, Mahmoud Khalil Al-Husary, Muhammad Siddiq Al-Minshawi, Muhammad Ayyub, Abdul Rahman Al-Sudais and Saud Al-Shuraim. We ran the app's own recognition model and ayah matching on every clip. Tested {{tested}} with the model in the current app.</p>
+    </div>
+  </section>
+
   <section class="band" id="read">
     <div class="wrap split">
       <div>
@@ -162,6 +176,7 @@
             <tr><th scope="row">Reading</th><td>Uthmani script with tajweed colours, or IndoPak script. Recitation audio for each ayah. The whole surah, with the current word highlighted.</td></tr>
             <tr><th scope="row">Translations</th><td>Saheeh International (English) and Muhiuddin Khan (Bangla) built in. More can be downloaded.</td></tr>
             <tr><th scope="row">Languages</th><td>English, Bangla (বাংলা) and Arabic (العربية).</td></tr>
+            <tr><th scope="row">Accuracy</th><td>Named the right ayah in 131 of 150 test clips (87%), and 129 of 150 with Reel-like noise (86%). It named no wrong ayahs in either test.</td></tr>
             <tr><th scope="row">Internet</th><td>Not needed to find an ayah. The recognition model and Quran text are on the phone.</td></tr>
             <tr><th scope="row">Privacy</th><td>Audio is processed on the phone and never recorded or uploaded. See the <a href="{{link:privacy}}">privacy policy</a>.</td></tr>
             <tr><th scope="row">Contact</th><td>info@insat.app</td></tr>
@@ -178,6 +193,7 @@
       <div class="faq">
         <details><summary>What is Insat?</summary><p>Insat is a free app for Android and iPhone that tells you which surah and ayah of the Quran is being recited. Play a Reel or Short with recitation, or hold your phone near a reciter, and tap Listen. Insat names the ayah, follows the recitation, and lets you read the Arabic with an English or Bangla translation.</p></details>
         <details><summary>How do I find out which surah is being recited?</summary><p>Open Insat and tap Listen while the recitation plays. Within a few seconds Insat shows the surah name and ayah number, for example Al-Baqarah 2:255, and keeps following as the reciter moves on. On Android this works for sound playing in another app as well as sound around you.</p></details>
+        <details><summary>How accurate is Insat?</summary><p>In our test of 150 short clips from professional reciters, Insat named the right ayah in 131 (87%) and never named a wrong one. With echo, crowd noise and phone compression added, it named 129 of 150 (86%), again with none wrong. When it isn't sure, it stays quiet instead of guessing.</p></details>
         <details><summary>Does it work with any reciter?</summary><p>Insat listens for the words of the recitation, not a particular voice, so it follows different reciters and styles. A clear recording works best. In a noisy room, hold the phone closer.</p></details>
         <details><summary>Why does Android ask to record the screen?</summary><p>To hear sound from another app, Android asks every app for permission to capture audio, each time listening starts. Insat only listens to the sound to find the ayah. Nothing is recorded, and nothing leaves your phone. Pausing and resuming doesn't ask again.</p></details>
         <details><summary>Why does it want to display over other apps?</summary><p>On Android, that permission lets the pill float over the Reel or Short you're watching. Without it, the ayah still shows in the app, the widget and the notification.</p></details>

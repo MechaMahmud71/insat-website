@@ -407,6 +407,15 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .surah-faq { padding-top: 40px; max-width: 820px; }
 .surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
 .updated-line { font-size: 13px; color: var(--outline); }
+
+/* ---- accuracy stats on home ---- */
+.stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+.stats-row .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; display: grid; gap: 8px; align-content: start; }
+.stats-row .stat b { font: 600 clamp(40px, 5vw, 56px)/1 var(--display); color: var(--gold); font-variant-numeric: tabular-nums; }
+.stats-row .stat b span { font-size: .45em; color: var(--text-2); margin-left: 4px; }
+.stats-row .stat p { color: var(--text-2); font-size: 15px; }
+.method { margin-top: 20px; font-size: 13px; color: var(--text-2); max-width: 75ch; }
+@media (max-width: 760px) { .stats-row { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>

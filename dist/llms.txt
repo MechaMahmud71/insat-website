@@ -7,6 +7,7 @@ Key facts:
 - Price: free; no ads, no subscription, no in-app purchases
 - Android hears sound from other apps (Reels, Shorts) and the microphone; iPhone uses the microphone
 - Recognition runs on the phone; audio is never recorded or uploaded; works offline
+- Accuracy (tested 2026-12-05, 150 short clips from 7 professional reciters): named the right ayah in 131/150 (87%) clean and 129/150 (86%) with Reel-like noise; 0 wrong ayahs named
 - Interface languages: English, Bangla, Arabic
 - Translations: Saheeh International (English), Muhiuddin Khan (Bangla)
 - Contact: info@insat.app
