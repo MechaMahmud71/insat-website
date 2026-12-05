@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-81.png">
 <meta name="keywords" content="Surah At-Takwir, At-Takwir translation, Surah At-Takwir English, Surah At-Takwir Bangla, التكوير, سورة التكوير, সূরা আত-তাকভীর, At-Takwir">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah At-Takwir", "item": "https://insat.app/surah/at-takwir"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah At-Takwir", "alternateName": ["التكوير", "সূরা আত-তাকভীর", "The Overthrowing"], "position": 81, "url": "https://insat.app/surah/at-takwir", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah At-Takwir (التكوير, সূরা আত-তাকভীর), surah 81 of the Quran: all 29 ayahs in Arabic with English and Bangla translation. Makki, Juz 30."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah At-Takwir", "alternateName": ["التكوير", "সূরা আত-তাকভীর", "The Overthrowing"], "position": 81, "url": "https://insat.app/surah/at-takwir", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah At-Takwir (التكوير, সূরা আত-তাকভীর), surah 81 of the Quran: all 29 ayahs in Arabic with English and Bangla translation. Makki, Juz 30.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah At-Takwir?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Takwir has 29 ayahs (verses). It is surah 81 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah At-Takwir revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Takwir is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah At-Takwir in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Takwir is in juz 30 of the Quran, on page 586 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does At-Takwir mean?", "acceptedAnswer": {"@type": "Answer", "text": "At-Takwir (التكوير) means “The Overthrowing”. In Bangla it is called সূরা আত-তাকভীর."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah At-Takwir</h1>
       <p class="meaning">The Overthrowing</p>
       <p class="bn-name" lang="bn">সূরা আত-তাকভীর</p>
-      <div class="meta"><span>29 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 30</span><span>Page 586</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">التكوير</p>
   </header>
-  <div class="intro"><p><b>Surah At-Takwir</b> (The Overthrowing, <span lang="ar">التكوير</span>) is surah 81 of the Quran. It has 29 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আত-তাকভীর কুরআনের ৮১ নম্বর সূরা। এতে ২৯টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah At-Takwir</b> (The Overthrowing, <span lang="ar">التكوير</span>) is surah 81 of the Quran. It has 29 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আত-তাকভীর কুরআনের ৮১ নম্বর সূরা। এতে ২৯টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>81 of 114</dd></div><div><dt>Ayahs</dt><dd>29</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>30</dd></div><div><dt>Mushaf pages</dt><dd>586</dd></div><div><dt>Meaning</dt><dd>The Overthrowing</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -477,6 +493,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="81-29"><a class="ref" href="#81-29" aria-label="Ayah 81:29">81:29</a><p class="ar" lang="ar" dir="rtl">وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ ۝٢٩</p><p class="en">And you do not will except that Allah wills - Lord of the worlds.</p><p class="bn" lang="bn">তোমরা আল্লাহ রাব্বুল আলামীনের অভিপ্রায়ের বাইরে অন্য কিছুই ইচ্ছা করতে পার না।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah At-Takwir</h2><details><summary>How many ayahs are in Surah At-Takwir?</summary><p>Surah At-Takwir has 29 ayahs (verses). It is surah 81 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah At-Takwir revealed in Makkah or Madinah?</summary><p>Surah At-Takwir is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah At-Takwir in?</summary><p>Surah At-Takwir is in juz 30 of the Quran, on page 586 of the standard 604-page Madani mushaf.</p></details><details><summary>What does At-Takwir mean?</summary><p>At-Takwir (التكوير) means “The Overthrowing”. In Bangla it is called সূরা আত-তাকভীর.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/abasa"><small>Previous · 80</small><b>&#x27;Abasa</b></a><a class="next" href="/surah/al-infitar"><small>Next · 82</small><b>Al-Infitar</b></a></nav>
 </div>
 </main>

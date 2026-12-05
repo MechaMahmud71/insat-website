@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-58.png">
 <meta name="keywords" content="Surah Al-Mujadila, Al-Mujadila translation, Surah Al-Mujadila English, Surah Al-Mujadila Bangla, المجادلة, سورة المجادلة, সূরা আল-মুজাদালা, Al-Mujaadila">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Al-Mujadila", "item": "https://insat.app/surah/al-mujadila"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Mujadila", "alternateName": ["المجادلة", "সূরা আল-মুজাদালা", "The Pleading Woman"], "position": 58, "url": "https://insat.app/surah/al-mujadila", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Mujadila (المجادلة, সূরা আল-মুজাদালা), surah 58 of the Quran: all 22 ayahs in Arabic with English and Bangla translation. Madani, Juz 28."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Mujadila", "alternateName": ["المجادلة", "সূরা আল-মুজাদালা", "The Pleading Woman"], "position": 58, "url": "https://insat.app/surah/al-mujadila", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Mujadila (المجادلة, সূরা আল-মুজাদালা), surah 58 of the Quran: all 22 ayahs in Arabic with English and Bangla translation. Madani, Juz 28.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Al-Mujadila?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Mujadila has 22 ayahs (verses). It is surah 58 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Al-Mujadila revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Mujadila is a Madani surah: it was revealed in Madinah."}}, {"@type": "Question", "name": "Which juz is Surah Al-Mujadila in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Mujadila is in juz 28 of the Quran, on pages 542 to 545 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Al-Mujadila mean?", "acceptedAnswer": {"@type": "Answer", "text": "Al-Mujadila (المجادلة) means “The Pleading Woman”. In Bangla it is called সূরা আল-মুজাদালা."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Al-Mujadila</h1>
       <p class="meaning">The Pleading Woman</p>
       <p class="bn-name" lang="bn">সূরা আল-মুজাদালা</p>
-      <div class="meta"><span>22 ayahs</span><span>Madani · revealed in Madinah</span><span>Juz 28</span><span>Page 542–545</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">المجادلة</p>
   </header>
-  <div class="intro"><p><b>Surah Al-Mujadila</b> (The Pleading Woman, <span lang="ar">المجادلة</span>) is surah 58 of the Quran. It has 22 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-মুজাদালা কুরআনের ৫৮ নম্বর সূরা। এতে ২২টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Al-Mujadila</b> (The Pleading Woman, <span lang="ar">المجادلة</span>) is surah 58 of the Quran. It has 22 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-মুজাদালা কুরআনের ৫৮ নম্বর সূরা। এতে ২২টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>58 of 114</dd></div><div><dt>Ayahs</dt><dd>22</dd></div><div><dt>Revealed in</dt><dd>Madinah (Madani)</dd></div><div><dt>Juz</dt><dd>28</dd></div><div><dt>Mushaf pages</dt><dd>542–545</dd></div><div><dt>Meaning</dt><dd>The Pleading Woman</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -470,6 +486,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="58-22"><a class="ref" href="#58-22" aria-label="Ayah 58:22">58:22</a><p class="ar" lang="ar" dir="rtl">لَّا تَجِدُ قَوْمًا يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ يُوَآدُّونَ مَنْ حَآدَّ ٱللَّهَ وَرَسُولَهُۥ وَلَوْ كَانُوٓا۟ ءَابَآءَهُمْ أَوْ أَبْنَآءَهُمْ أَوْ إِخْوَٰنَهُمْ أَوْ عَشِيرَتَهُمْ أُو۟لَٰٓئِكَ كَتَبَ فِى قُلُوبِهِمُ ٱلْإِيمَٰنَ وَأَيَّدَهُم بِرُوحٍ مِّنْهُ وَيُدْخِلُهُمْ جَنَّٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا رَضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ أُو۟لَٰٓئِكَ حِزْبُ ٱللَّهِ أَلَآ إِنَّ حِزْبَ ٱللَّهِ هُمُ ٱلْمُفْلِحُونَ ۝٢٢</p><p class="en">You will not find a people who believe in Allah and the Last Day having affection for those who oppose Allah and His Messenger, even if they were their fathers or their sons or their brothers or their kindred. Those - He has decreed within their hearts faith and supported them with spirit from Him. And We will admit them to gardens beneath which rivers flow, wherein they abide eternally. Allah is pleased with them, and they are pleased with Him - those are the party of Allah. Unquestionably, the party of Allah - they are the successful.</p><p class="bn" lang="bn">যারা আল্লাহ ও পরকালে বিশ্বাস করে, তাদেরকে আপনি আল্লাহ ও তাঁর রসূলের বিরুদ্ধাচরণকারীদের সাথে বন্ধুত্ব করতে দেখবেন না, যদিও তারা তাদের পিতা, পুত্র, ভ্রাতা অথবা জ্ঞাতি-গোষ্ঠী হয়। তাদের অন্তরে আল্লাহ ঈমান লিখে দিয়েছেন এবং তাদেরকে শক্তিশালী করেছেন তাঁর অদৃশ্য শক্তি দ্বারা। তিনি তাদেরকে জান্নাতে দাখিল করবেন, যার তলদেশে নদী প্রবাহিত। তারা তথায় চিরকাল থাকবে। আল্লাহ তাদের প্রতি সন্তুষ্ট এবং তারা আল্লাহর প্রতি সন্তুষ্ট। তারাই আল্লাহর দল। জেনে রাখ, আল্লাহর দলই সফলকাম হবে।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Al-Mujadila</h2><details><summary>How many ayahs are in Surah Al-Mujadila?</summary><p>Surah Al-Mujadila has 22 ayahs (verses). It is surah 58 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Al-Mujadila revealed in Makkah or Madinah?</summary><p>Surah Al-Mujadila is a Madani surah: it was revealed in Madinah.</p></details><details><summary>Which juz is Surah Al-Mujadila in?</summary><p>Surah Al-Mujadila is in juz 28 of the Quran, on pages 542 to 545 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Al-Mujadila mean?</summary><p>Al-Mujadila (المجادلة) means “The Pleading Woman”. In Bangla it is called সূরা আল-মুজাদালা.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/al-hadid"><small>Previous · 57</small><b>Al-Hadid</b></a><a class="next" href="/surah/al-hashr"><small>Next · 59</small><b>Al-Hashr</b></a></nav>
 </div>
 </main>

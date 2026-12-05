@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-40.png">
 <meta name="keywords" content="Surah Ghafir, Ghafir translation, Surah Ghafir English, Surah Ghafir Bangla, غافر, سورة غافر, সূরা গাফির, Al-Ghaafir, Surah Al-Mu&#x27;min">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Ghafir", "item": "https://insat.app/surah/ghafir"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ghafir", "alternateName": ["غافر", "সূরা গাফির", "The Forgiver", "Al-Mu'min"], "position": 40, "url": "https://insat.app/surah/ghafir", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ghafir (غافر, সূরা গাফির), surah 40 of the Quran: all 85 ayahs in Arabic with English and Bangla translation. Makki, Juz 24."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ghafir", "alternateName": ["غافر", "সূরা গাফির", "The Forgiver", "Al-Mu'min"], "position": 40, "url": "https://insat.app/surah/ghafir", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ghafir (غافر, সূরা গাফির), surah 40 of the Quran: all 85 ayahs in Arabic with English and Bangla translation. Makki, Juz 24.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Ghafir?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ghafir has 85 ayahs (verses). It is surah 40 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Ghafir revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ghafir is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Ghafir in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ghafir is in juz 24 of the Quran, on pages 467 to 476 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Ghafir mean?", "acceptedAnswer": {"@type": "Answer", "text": "Ghafir (غافر) means “The Forgiver”. In Bangla it is called সূরা গাফির."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Ghafir</h1>
       <p class="meaning">The Forgiver</p>
       <p class="bn-name" lang="bn">সূরা গাফির</p>
-      <div class="meta"><span>85 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 24</span><span>Page 467–476</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">غافر</p>
   </header>
-  <div class="intro"><p><b>Surah Ghafir</b> (The Forgiver, <span lang="ar">غافر</span>) is surah 40 of the Quran. It has 85 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Al-Mu&#x27;min.</p><p class="bn" lang="bn">সূরা গাফির কুরআনের ৪০ নম্বর সূরা। এতে ৮৫টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Ghafir</b> (The Forgiver, <span lang="ar">غافر</span>) is surah 40 of the Quran. It has 85 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Al-Mu&#x27;min.</p><p class="bn" lang="bn">সূরা গাফির কুরআনের ৪০ নম্বর সূরা। এতে ৮৫টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>40 of 114</dd></div><div><dt>Ayahs</dt><dd>85</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>24</dd></div><div><dt>Mushaf pages</dt><dd>467–476</dd></div><div><dt>Meaning</dt><dd>The Forgiver</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -533,6 +549,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="40-85"><a class="ref" href="#40-85" aria-label="Ayah 40:85">40:85</a><p class="ar" lang="ar" dir="rtl">فَلَمْ يَكُ يَنفَعُهُمْ إِيمَٰنُهُمْ لَمَّا رَأَوْا۟ بَأْسَنَا سُنَّتَ ٱللَّهِ ٱلَّتِى قَدْ خَلَتْ فِى عِبَادِهِۦ وَخَسِرَ هُنَالِكَ ٱلْكَٰفِرُونَ ۝٨٥</p><p class="en">But never did their faith benefit them once they saw Our punishment. [It is] the established way of Allah which has preceded among His servants. And the disbelievers thereupon lost [all].</p><p class="bn" lang="bn">অতঃপর তাদের এ ঈমান তাদের কোন উপকারে আসল না যখন তারা শাস্তি প্রত্যক্ষ করল। আল্লাহর এ নিয়মই পূর্ব থেকে তাঁর বান্দাদের মধ্যে প্রচলিত হয়েছে। সেক্ষেত্রে কাফেররা ক্ষতিগ্রস্ত হয়।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Ghafir</h2><details><summary>How many ayahs are in Surah Ghafir?</summary><p>Surah Ghafir has 85 ayahs (verses). It is surah 40 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Ghafir revealed in Makkah or Madinah?</summary><p>Surah Ghafir is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Ghafir in?</summary><p>Surah Ghafir is in juz 24 of the Quran, on pages 467 to 476 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Ghafir mean?</summary><p>Ghafir (غافر) means “The Forgiver”. In Bangla it is called সূরা গাফির.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/az-zumar"><small>Previous · 39</small><b>Az-Zumar</b></a><a class="next" href="/surah/fussilat"><small>Next · 41</small><b>Fussilat</b></a></nav>
 </div>
 </main>

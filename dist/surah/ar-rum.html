@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-30.png">
 <meta name="keywords" content="Surah Ar-Rum, Ar-Rum translation, Surah Ar-Rum English, Surah Ar-Rum Bangla, الروم, سورة الروم, সূরা আর-রূম, Ar-Room">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Ar-Rum", "item": "https://insat.app/surah/ar-rum"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ar-Rum", "alternateName": ["الروم", "সূরা আর-রূম", "The Romans"], "position": 30, "url": "https://insat.app/surah/ar-rum", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ar-Rum (الروم, সূরা আর-রূম), surah 30 of the Quran: all 60 ayahs in Arabic with English and Bangla translation. Makki, Juz 21."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ar-Rum", "alternateName": ["الروم", "সূরা আর-রূম", "The Romans"], "position": 30, "url": "https://insat.app/surah/ar-rum", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ar-Rum (الروم, সূরা আর-রূম), surah 30 of the Quran: all 60 ayahs in Arabic with English and Bangla translation. Makki, Juz 21.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Ar-Rum?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ar-Rum has 60 ayahs (verses). It is surah 30 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Ar-Rum revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ar-Rum is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Ar-Rum in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ar-Rum is in juz 21 of the Quran, on pages 404 to 410 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Ar-Rum mean?", "acceptedAnswer": {"@type": "Answer", "text": "Ar-Rum (الروم) means “The Romans”. In Bangla it is called সূরা আর-রূম."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Ar-Rum</h1>
       <p class="meaning">The Romans</p>
       <p class="bn-name" lang="bn">সূরা আর-রূম</p>
-      <div class="meta"><span>60 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 21</span><span>Page 404–410</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">الروم</p>
   </header>
-  <div class="intro"><p><b>Surah Ar-Rum</b> (The Romans, <span lang="ar">الروم</span>) is surah 30 of the Quran. It has 60 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আর-রূম কুরআনের ৩০ নম্বর সূরা। এতে ৬০টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Ar-Rum</b> (The Romans, <span lang="ar">الروم</span>) is surah 30 of the Quran. It has 60 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আর-রূম কুরআনের ৩০ নম্বর সূরা। এতে ৬০টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>30 of 114</dd></div><div><dt>Ayahs</dt><dd>60</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>21</dd></div><div><dt>Mushaf pages</dt><dd>404–410</dd></div><div><dt>Meaning</dt><dd>The Romans</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -508,6 +524,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="30-60"><a class="ref" href="#30-60" aria-label="Ayah 30:60">30:60</a><p class="ar" lang="ar" dir="rtl">فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ وَلَا يَسْتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ ۝٦٠</p><p class="en">So be patient. Indeed, the promise of Allah is truth. And let them not disquiet you who are not certain [in faith].</p><p class="bn" lang="bn">অতএব, আপনি সবর করুন। আল্লাহর ওয়াদা সত্য। যারা বিশ্বাসী নয়, তারা যেন আপনাকে বিচলিত করতে না পারে।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Ar-Rum</h2><details><summary>How many ayahs are in Surah Ar-Rum?</summary><p>Surah Ar-Rum has 60 ayahs (verses). It is surah 30 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Ar-Rum revealed in Makkah or Madinah?</summary><p>Surah Ar-Rum is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Ar-Rum in?</summary><p>Surah Ar-Rum is in juz 21 of the Quran, on pages 404 to 410 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Ar-Rum mean?</summary><p>Ar-Rum (الروم) means “The Romans”. In Bangla it is called সূরা আর-রূম.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/al-ankabut"><small>Previous · 29</small><b>Al-&#x27;Ankabut</b></a><a class="next" href="/surah/luqman"><small>Next · 31</small><b>Luqman</b></a></nav>
 </div>
 </main>

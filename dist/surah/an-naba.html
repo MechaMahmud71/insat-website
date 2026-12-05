@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-78.png">
 <meta name="keywords" content="Surah An-Naba, An-Naba translation, Surah An-Naba English, Surah An-Naba Bangla, النبإ, سورة النبإ, সূরা আন-নাবা, An-Naba, Surah Naba, Surah Amma">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah An-Naba", "item": "https://insat.app/surah/an-naba"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah An-Naba", "alternateName": ["النبإ", "সূরা আন-নাবা", "The Tidings", "Naba", "Amma"], "position": 78, "url": "https://insat.app/surah/an-naba", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah An-Naba (النبإ, সূরা আন-নাবা), surah 78 of the Quran: all 40 ayahs in Arabic with English and Bangla translation. Makki, Juz 30."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah An-Naba", "alternateName": ["النبإ", "সূরা আন-নাবা", "The Tidings", "Naba", "Amma"], "position": 78, "url": "https://insat.app/surah/an-naba", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah An-Naba (النبإ, সূরা আন-নাবা), surah 78 of the Quran: all 40 ayahs in Arabic with English and Bangla translation. Makki, Juz 30.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah An-Naba?", "acceptedAnswer": {"@type": "Answer", "text": "Surah An-Naba has 40 ayahs (verses). It is surah 78 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah An-Naba revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah An-Naba is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah An-Naba in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah An-Naba is in juz 30 of the Quran, on pages 582 to 583 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does An-Naba mean?", "acceptedAnswer": {"@type": "Answer", "text": "An-Naba (النبإ) means “The Tidings”. In Bangla it is called সূরা আন-নাবা."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah An-Naba</h1>
       <p class="meaning">The Tidings</p>
       <p class="bn-name" lang="bn">সূরা আন-নাবা</p>
-      <div class="meta"><span>40 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 30</span><span>Page 582–583</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">النبإ</p>
   </header>
-  <div class="intro"><p><b>Surah An-Naba</b> (The Tidings, <span lang="ar">النبإ</span>) is surah 78 of the Quran. It has 40 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Naba, Amma.</p><p class="bn" lang="bn">সূরা আন-নাবা কুরআনের ৭৮ নম্বর সূরা। এতে ৪০টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah An-Naba</b> (The Tidings, <span lang="ar">النبإ</span>) is surah 78 of the Quran. It has 40 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Naba, Amma.</p><p class="bn" lang="bn">সূরা আন-নাবা কুরআনের ৭৮ নম্বর সূরা। এতে ৪০টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>78 of 114</dd></div><div><dt>Ayahs</dt><dd>40</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>30</dd></div><div><dt>Mushaf pages</dt><dd>582–583</dd></div><div><dt>Meaning</dt><dd>The Tidings</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -488,6 +504,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="78-40"><a class="ref" href="#78-40" aria-label="Ayah 78:40">78:40</a><p class="ar" lang="ar" dir="rtl">إِنَّآ أَنذَرْنَٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا ۝٤٠</p><p class="en">Indeed, We have warned you of a near punishment on the Day when a man will observe what his hands have put forth and the disbeliever will say, &quot;Oh, I wish that I were dust!&quot;</p><p class="bn" lang="bn">আমি তোমাদেরকে আসন্ন শাস্তি সম্পর্কে সতর্ক করলাম, যেদিন মানুষ প্রত্যেক্ষ করবে যা সে সামনে প্রেরণ করেছে এবং কাফের বলবেঃ হায়, আফসোস-আমি যদি মাটি হয়ে যেতাম।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah An-Naba</h2><details><summary>How many ayahs are in Surah An-Naba?</summary><p>Surah An-Naba has 40 ayahs (verses). It is surah 78 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah An-Naba revealed in Makkah or Madinah?</summary><p>Surah An-Naba is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah An-Naba in?</summary><p>Surah An-Naba is in juz 30 of the Quran, on pages 582 to 583 of the standard 604-page Madani mushaf.</p></details><details><summary>What does An-Naba mean?</summary><p>An-Naba (النبإ) means “The Tidings”. In Bangla it is called সূরা আন-নাবা.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/al-mursalat"><small>Previous · 77</small><b>Al-Mursalat</b></a><a class="next" href="/surah/an-naziat"><small>Next · 79</small><b>An-Nazi&#x27;at</b></a></nav>
 </div>
 </main>

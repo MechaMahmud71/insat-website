@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-3.png">
 <meta name="keywords" content="Surah Ali &#x27;Imran, Ali &#x27;Imran translation, Surah Ali &#x27;Imran English, Surah Ali &#x27;Imran Bangla, آل عمران, سورة آل عمران, সূরা আলে ইমরান, Aal-i-Imraan, Surah Al-Imran, Surah Aal-e-Imran">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Ali 'Imran", "item": "https://insat.app/surah/ali-imran"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ali 'Imran", "alternateName": ["آل عمران", "সূরা আলে ইমরান", "Family of Imran", "Al-Imran", "Aal-e-Imran"], "position": 3, "url": "https://insat.app/surah/ali-imran", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ali 'Imran (آل عمران, সূরা আলে ইমরান), surah 3 of the Quran: all 200 ayahs in Arabic with English and Bangla translation. Madani, Juz 3–4."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ali 'Imran", "alternateName": ["آل عمران", "সূরা আলে ইমরান", "Family of Imran", "Al-Imran", "Aal-e-Imran"], "position": 3, "url": "https://insat.app/surah/ali-imran", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ali 'Imran (آل عمران, সূরা আলে ইমরান), surah 3 of the Quran: all 200 ayahs in Arabic with English and Bangla translation. Madani, Juz 3–4.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Ali 'Imran?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ali 'Imran has 200 ayahs (verses). It is surah 3 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Ali 'Imran revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ali 'Imran is a Madani surah: it was revealed in Madinah."}}, {"@type": "Question", "name": "Which juz is Surah Ali 'Imran in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ali 'Imran is in juz 3 to 4 of the Quran, on pages 50 to 76 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Ali 'Imran mean?", "acceptedAnswer": {"@type": "Answer", "text": "Ali 'Imran (آل عمران) means “Family of Imran”. In Bangla it is called সূরা আলে ইমরান."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Ali &#x27;Imran</h1>
       <p class="meaning">Family of Imran</p>
       <p class="bn-name" lang="bn">সূরা আলে ইমরান</p>
-      <div class="meta"><span>200 ayahs</span><span>Madani · revealed in Madinah</span><span>Juz 3–4</span><span>Page 50–76</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">آل عمران</p>
   </header>
-  <div class="intro"><p><b>Surah Ali &#x27;Imran</b> (Family of Imran, <span lang="ar">آل عمران</span>) is surah 3 of the Quran. It has 200 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Al-Imran, Aal-e-Imran.</p><p class="bn" lang="bn">সূরা আলে ইমরান কুরআনের ৩ নম্বর সূরা। এতে ২০০টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Ali &#x27;Imran</b> (Family of Imran, <span lang="ar">آل عمران</span>) is surah 3 of the Quran. It has 200 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Al-Imran, Aal-e-Imran.</p><p class="bn" lang="bn">সূরা আলে ইমরান কুরআনের ৩ নম্বর সূরা। এতে ২০০টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>3 of 114</dd></div><div><dt>Ayahs</dt><dd>200</dd></div><div><dt>Revealed in</dt><dd>Madinah (Madani)</dd></div><div><dt>Juz</dt><dd>3–4</dd></div><div><dt>Mushaf pages</dt><dd>50–76</dd></div><div><dt>Meaning</dt><dd>Family of Imran</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -648,6 +664,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="3-200"><a class="ref" href="#3-200" aria-label="Ayah 3:200">3:200</a><p class="ar" lang="ar" dir="rtl">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱصْبِرُوا۟ وَصَابِرُوا۟ وَرَابِطُوا۟ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ ۝٢٠٠</p><p class="en">O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful.</p><p class="bn" lang="bn">হে ঈমানদানগণ! ধৈর্য্য ধারণ কর এবং মোকাবেলায় দৃঢ়তা অবলম্বন কর। আর আল্লাহকে ভয় করতে থাক যাতে তোমরা তোমাদের উদ্দেশ্য লাভে সমর্থ হতে পার।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Ali &#x27;Imran</h2><details><summary>How many ayahs are in Surah Ali &#x27;Imran?</summary><p>Surah Ali &#x27;Imran has 200 ayahs (verses). It is surah 3 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Ali &#x27;Imran revealed in Makkah or Madinah?</summary><p>Surah Ali &#x27;Imran is a Madani surah: it was revealed in Madinah.</p></details><details><summary>Which juz is Surah Ali &#x27;Imran in?</summary><p>Surah Ali &#x27;Imran is in juz 3 to 4 of the Quran, on pages 50 to 76 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Ali &#x27;Imran mean?</summary><p>Ali &#x27;Imran (آل عمران) means “Family of Imran”. In Bangla it is called সূরা আলে ইমরান.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/al-baqarah"><small>Previous · 2</small><b>Al-Baqarah</b></a><a class="next" href="/surah/an-nisa"><small>Next · 4</small><b>An-Nisa</b></a></nav>
 </div>
 </main>

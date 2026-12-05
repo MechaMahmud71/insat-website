@@ -27,8 +27,10 @@
 <meta name="twitter:description" content="Insat names the surah and ayah being recited, in a Reel, a Short, a mosque or on TV. Free for Android and iPhone, with no ads. Audio never leaves your phone.">
 <meta name="twitter:image" content="https://insat.app/og/home.png">
 <meta name="keywords" content="Quran ayah finder, identify Quran recitation, which surah is this, Quran recognition app, find ayah by audio, Shazam for Quran, Quran app Android, Quran app iPhone, কুরআন আয়াত খুঁজুন">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Insat", "alternateName": "Insat Ayah Finder", "url": "https://insat.app/", "description": "Insat names the surah and ayah being recited, in a Reel, a Short, a mosque or on TV. Free for Android and iPhone, with no ads. Audio never leaves your phone.", "operatingSystem": "Android 10+, iOS 16.1+", "applicationCategory": "ReferenceApplication", "inLanguage": ["en", "bn", "ar"], "image": "https://insat.app/og/home.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Insat", "url": "https://insat.app/", "inLanguage": ["en", "bn", "ar"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Insat", "alternateName": "Insat Ayah Finder", "url": "https://insat.app/", "description": "Insat names the surah and ayah being recited, in a Reel, a Short, a mosque or on TV. Free for Android and iPhone, with no ads. Audio never leaves your phone.", "operatingSystem": "Android 10+, iOS 16.1+", "applicationCategory": "ReferenceApplication", "inLanguage": ["en", "bn", "ar"], "image": "https://insat.app/og/home.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Insat", "url": "https://insat.app/", "inLanguage": ["en", "bn", "ar"], "dateModified": "2026-12-05"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Insat", "url": "https://insat.app/", "logo": "https://insat.app/apple-touch-icon.png", "email": "info@insat.app"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Insat?", "acceptedAnswer": {"@type": "Answer", "text": "Insat is a free app for Android and iPhone that tells you which surah and ayah of the Quran is being recited. Play a Reel or Short with recitation, or hold your phone near a reciter, and tap Listen. Insat names the ayah, follows the recitation, and lets you read the Arabic with an English or Bangla translation."}}, {"@type": "Question", "name": "How do I find out which surah is being recited?", "acceptedAnswer": {"@type": "Answer", "text": "Open Insat and tap Listen while the recitation plays. Within a few seconds Insat shows the surah name and ayah number, for example Al-Baqarah 2:255, and keeps following as the reciter moves on. On Android this works for sound playing in another app as well as sound around you."}}, {"@type": "Question", "name": "Does it work with any reciter?", "acceptedAnswer": {"@type": "Answer", "text": "Insat listens for the words of the recitation, not a particular voice, so it follows different reciters and styles. A clear recording works best. In a noisy room, hold the phone closer."}}, {"@type": "Question", "name": "Why does Android ask to record the screen?", "acceptedAnswer": {"@type": "Answer", "text": "To hear sound from another app, Android asks every app for permission to capture audio, each time listening starts. Insat only listens to the sound to find the ayah. Nothing is recorded, and nothing leaves your phone. Pausing and resuming doesn't ask again."}}, {"@type": "Question", "name": "Why does it want to display over other apps?", "acceptedAnswer": {"@type": "Answer", "text": "On Android, that permission lets the pill float over the Reel or Short you're watching. Without it, the ayah still shows in the app, the widget and the notification."}}, {"@type": "Question", "name": "Does it use a lot of battery?", "acceptedAnswer": {"@type": "Answer", "text": "Listening uses the microphone and the phone's processor, so longer sessions use more battery. You choose how long a session lasts in Settings, and Insat stops on its own when the recitation ends."}}, {"@type": "Question", "name": "What's different on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone doesn't let apps hear sound from other apps, so on iPhone Insat listens through the microphone. Play the recitation out loud, or listen in the mosque, and the ayah shows in the app, on the lock screen and in the Dynamic Island. The floating pill over Reels and Shorts is on Android only."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No ads, no subscription and no paid features."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +393,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -578,11 +595,37 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
     </div>
   </section>
 
+  <section class="band" id="facts">
+    <div class="wrap">
+      <span class="eyebrow">At a glance</span>
+      <h2>Insat in brief</h2>
+      <div class="facts-wrap">
+        <table class="facts-table">
+          <tbody>
+            <tr><th scope="row">What it does</th><td>Names the surah and ayah of the Quran being recited, and follows the recitation from ayah to ayah.</td></tr>
+            <tr><th scope="row">Platforms</th><td>Android 10 and newer. iPhone with iOS 16.1 and newer.</td></tr>
+            <tr><th scope="row">Price</th><td>Free. No ads, no subscription and no in-app purchases.</td></tr>
+            <tr><th scope="row">What it can hear</th><td>On Android: sound playing in other apps (Instagram Reels, YouTube Shorts and others) and sound around you. On iPhone: sound around you, through the microphone.</td></tr>
+            <tr><th scope="row">Where the ayah shows</th><td>A floating pill over other apps (Android), the lock screen, the notification, a home-screen widget (Android) and a Live Activity (iPhone).</td></tr>
+            <tr><th scope="row">Reading</th><td>Uthmani script with tajweed colours, or IndoPak script. Recitation audio for each ayah. The whole surah, with the current word highlighted.</td></tr>
+            <tr><th scope="row">Translations</th><td>Saheeh International (English) and Muhiuddin Khan (Bangla) built in. More can be downloaded.</td></tr>
+            <tr><th scope="row">Languages</th><td>English, Bangla (বাংলা) and Arabic (العربية).</td></tr>
+            <tr><th scope="row">Internet</th><td>Not needed to find an ayah. The recognition model and Quran text are on the phone.</td></tr>
+            <tr><th scope="row">Privacy</th><td>Audio is processed on the phone and never recorded or uploaded. See the <a href="/privacy">privacy policy</a>.</td></tr>
+            <tr><th scope="row">Contact</th><td>info@insat.app</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="band" id="faq">
     <div class="wrap">
       <span class="eyebrow">Questions</span>
       <h2>Before you install</h2>
       <div class="faq">
+        <details><summary>What is Insat?</summary><p>Insat is a free app for Android and iPhone that tells you which surah and ayah of the Quran is being recited. Play a Reel or Short with recitation, or hold your phone near a reciter, and tap Listen. Insat names the ayah, follows the recitation, and lets you read the Arabic with an English or Bangla translation.</p></details>
+        <details><summary>How do I find out which surah is being recited?</summary><p>Open Insat and tap Listen while the recitation plays. Within a few seconds Insat shows the surah name and ayah number, for example Al-Baqarah 2:255, and keeps following as the reciter moves on. On Android this works for sound playing in another app as well as sound around you.</p></details>
         <details><summary>Does it work with any reciter?</summary><p>Insat listens for the words of the recitation, not a particular voice, so it follows different reciters and styles. A clear recording works best. In a noisy room, hold the phone closer.</p></details>
         <details><summary>Why does Android ask to record the screen?</summary><p>To hear sound from another app, Android asks every app for permission to capture audio, each time listening starts. Insat only listens to the sound to find the ayah. Nothing is recorded, and nothing leaves your phone. Pausing and resuming doesn't ask again.</p></details>
         <details><summary>Why does it want to display over other apps?</summary><p>On Android, that permission lets the pill float over the Reel or Short you're watching. Without it, the ayah still shows in the app, the widget and the notification.</p></details>

@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-48.png">
 <meta name="keywords" content="Surah Al-Fath, Al-Fath translation, Surah Al-Fath English, Surah Al-Fath Bangla, الفتح, سورة الفتح, সূরা আল-ফাতহ, Al-Fath">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Al-Fath", "item": "https://insat.app/surah/al-fath"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Fath", "alternateName": ["الفتح", "সূরা আল-ফাতহ", "The Victory"], "position": 48, "url": "https://insat.app/surah/al-fath", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Fath (الفتح, সূরা আল-ফাতহ), surah 48 of the Quran: all 29 ayahs in Arabic with English and Bangla translation. Madani, Juz 26."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Fath", "alternateName": ["الفتح", "সূরা আল-ফাতহ", "The Victory"], "position": 48, "url": "https://insat.app/surah/al-fath", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Fath (الفتح, সূরা আল-ফাতহ), surah 48 of the Quran: all 29 ayahs in Arabic with English and Bangla translation. Madani, Juz 26.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Al-Fath?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Fath has 29 ayahs (verses). It is surah 48 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Al-Fath revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Fath is a Madani surah: it was revealed in Madinah."}}, {"@type": "Question", "name": "Which juz is Surah Al-Fath in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Fath is in juz 26 of the Quran, on pages 511 to 515 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Al-Fath mean?", "acceptedAnswer": {"@type": "Answer", "text": "Al-Fath (الفتح) means “The Victory”. In Bangla it is called সূরা আল-ফাতহ."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Al-Fath</h1>
       <p class="meaning">The Victory</p>
       <p class="bn-name" lang="bn">সূরা আল-ফাতহ</p>
-      <div class="meta"><span>29 ayahs</span><span>Madani · revealed in Madinah</span><span>Juz 26</span><span>Page 511–515</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">الفتح</p>
   </header>
-  <div class="intro"><p><b>Surah Al-Fath</b> (The Victory, <span lang="ar">الفتح</span>) is surah 48 of the Quran. It has 29 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-ফাতহ কুরআনের ৪৮ নম্বর সূরা। এতে ২৯টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Al-Fath</b> (The Victory, <span lang="ar">الفتح</span>) is surah 48 of the Quran. It has 29 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-ফাতহ কুরআনের ৪৮ নম্বর সূরা। এতে ২৯টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>48 of 114</dd></div><div><dt>Ayahs</dt><dd>29</dd></div><div><dt>Revealed in</dt><dd>Madinah (Madani)</dd></div><div><dt>Juz</dt><dd>26</dd></div><div><dt>Mushaf pages</dt><dd>511–515</dd></div><div><dt>Meaning</dt><dd>The Victory</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -477,6 +493,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="48-29"><a class="ref" href="#48-29" aria-label="Ayah 48:29">48:29</a><p class="ar" lang="ar" dir="rtl">مُّحَمَّدٌ رَّسُولُ ٱللَّهِ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ تَرَىٰهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلًا مِّنَ ٱللَّهِ وَرِضْوَٰنًا سِيمَاهُمْ فِى وُجُوهِهِم مِّنْ أَثَرِ ٱلسُّجُودِ ذَٰلِكَ مَثَلُهُمْ فِى ٱلتَّوْرَىٰةِ وَمَثَلُهُمْ فِى ٱلْإِنجِيلِ كَزَرْعٍ أَخْرَجَ شَطْـَٔهُۥ فَـَٔازَرَهُۥ فَٱسْتَغْلَظَ فَٱسْتَوَىٰ عَلَىٰ سُوقِهِۦ يُعْجِبُ ٱلزُّرَّاعَ لِيَغِيظَ بِهِمُ ٱلْكُفَّارَ وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ مِنْهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًۢا ۝٢٩</p><p class="en">Muhammad is the Messenger of Allah; and those with him are forceful against the disbelievers, merciful among themselves. You see them bowing and prostrating [in prayer], seeking bounty from Allah and [His] pleasure. Their mark is on their faces from the trace of prostration. That is their description in the Torah. And their description in the Gospel is as a plant which produces its offshoots and strengthens them so they grow firm and stand upon their stalks, delighting the sowers - so that Allah may enrage by them the disbelievers. Allah has promised those who believe and do righteous deeds among them forgiveness and a great reward.</p><p class="bn" lang="bn">মুহাম্মদ আল্লাহর রসূল এবং তাঁর সহচরগণ কাফেরদের প্রতি কঠোর, নিজেদের মধ্যে পরস্পর সহানুভূতিশীল। আল্লাহর অনুগ্রহ ও সন্তুষ্টি কামনায় আপনি তাদেরকে রুকু ও সেজদারত দেখবেন। তাদের মুখমন্ডলে রয়েছে সেজদার চিহ্ন । তওরাতে তাদের অবস্থা এরূপ এবং ইঞ্জিলে তাদের অবস্থা যেমন একটি চারা গাছ যা থেকে নির্গত হয় কিশলয়, অতঃপর তা শক্ত ও মজবুত হয় এবং কান্ডের উপর দাঁড়ায় দৃঢ়ভাবে-চাষীকে আনন্দে অভিভুত করে-যাতে আল্লাহ তাদের দ্বারা কাফেরদের অন্তর্জালা সৃষ্টি করেন। তাদের মধ্যে যারা বিশ্বাস স্থাপন করে এবং সৎকর্ম করে, আল্লাহ তাদেরকে ক্ষমা ও মহাপুরস্কারের ওয়াদা দিয়েছেন।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Al-Fath</h2><details><summary>How many ayahs are in Surah Al-Fath?</summary><p>Surah Al-Fath has 29 ayahs (verses). It is surah 48 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Al-Fath revealed in Makkah or Madinah?</summary><p>Surah Al-Fath is a Madani surah: it was revealed in Madinah.</p></details><details><summary>Which juz is Surah Al-Fath in?</summary><p>Surah Al-Fath is in juz 26 of the Quran, on pages 511 to 515 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Al-Fath mean?</summary><p>Al-Fath (الفتح) means “The Victory”. In Bangla it is called সূরা আল-ফাতহ.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/muhammad"><small>Previous · 47</small><b>Muhammad</b></a><a class="next" href="/surah/al-hujurat"><small>Next · 49</small><b>Al-Hujurat</b></a></nav>
 </div>
 </main>

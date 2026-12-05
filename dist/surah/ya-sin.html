@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-36.png">
 <meta name="keywords" content="Surah Ya-Sin, Ya-Sin translation, Surah Ya-Sin English, Surah Ya-Sin Bangla, يس, سورة يس, সূরা ইয়াসীন, Yaseen, Surah Yasin, Surah Yaseen, Surah Ya Seen, Surah Surah Yasin">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Ya-Sin", "item": "https://insat.app/surah/ya-sin"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ya-Sin", "alternateName": ["يس", "সূরা ইয়াসীন", "Ya Sin", "Yasin", "Yaseen", "Ya Seen", "Surah Yasin"], "position": 36, "url": "https://insat.app/surah/ya-sin", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ya-Sin (يس, সূরা ইয়াসীন), surah 36 of the Quran: all 83 ayahs in Arabic with English and Bangla translation. Makki, Juz 22–23."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Ya-Sin", "alternateName": ["يس", "সূরা ইয়াসীন", "Ya Sin", "Yasin", "Yaseen", "Ya Seen", "Surah Yasin"], "position": 36, "url": "https://insat.app/surah/ya-sin", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Ya-Sin (يس, সূরা ইয়াসীন), surah 36 of the Quran: all 83 ayahs in Arabic with English and Bangla translation. Makki, Juz 22–23.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Ya-Sin?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ya-Sin has 83 ayahs (verses). It is surah 36 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Ya-Sin revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ya-Sin is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Ya-Sin in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Ya-Sin is in juz 22 to 23 of the Quran, on pages 440 to 445 of the standard 604-page Madani mushaf."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Ya-Sin</h1>
       <p class="meaning">Ya Sin</p>
       <p class="bn-name" lang="bn">সূরা ইয়াসীন</p>
-      <div class="meta"><span>83 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 22–23</span><span>Page 440–445</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">يس</p>
   </header>
-  <div class="intro"><p><b>Surah Ya-Sin</b> (Ya Sin, <span lang="ar">يس</span>) is surah 36 of the Quran. It has 83 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Yasin, Yaseen, Ya Seen, Surah Yasin.</p><p class="bn" lang="bn">সূরা ইয়াসীন কুরআনের ৩৬ নম্বর সূরা। এতে ৮৩টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Ya-Sin</b> (Ya Sin, <span lang="ar">يس</span>) is surah 36 of the Quran. It has 83 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan. Also known as Yasin, Yaseen, Ya Seen, Surah Yasin.</p><p class="bn" lang="bn">সূরা ইয়াসীন কুরআনের ৩৬ নম্বর সূরা। এতে ৮৩টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>36 of 114</dd></div><div><dt>Ayahs</dt><dd>83</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>22–23</dd></div><div><dt>Mushaf pages</dt><dd>440–445</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -531,6 +547,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="36-83"><a class="ref" href="#36-83" aria-label="Ayah 36:83">36:83</a><p class="ar" lang="ar" dir="rtl">فَسُبْحَٰنَ ٱلَّذِى بِيَدِهِۦ مَلَكُوتُ كُلِّ شَىْءٍ وَإِلَيْهِ تُرْجَعُونَ ۝٨٣</p><p class="en">So exalted is He in whose hand is the realm of all things, and to Him you will be returned.</p><p class="bn" lang="bn">অতএব পবিত্র তিনি, যাঁর হাতে সবকিছুর রাজত্ব এবং তাঁরই দিকে তোমরা প্রত্যাবর্তিত হবে।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Ya-Sin</h2><details><summary>How many ayahs are in Surah Ya-Sin?</summary><p>Surah Ya-Sin has 83 ayahs (verses). It is surah 36 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Ya-Sin revealed in Makkah or Madinah?</summary><p>Surah Ya-Sin is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Ya-Sin in?</summary><p>Surah Ya-Sin is in juz 22 to 23 of the Quran, on pages 440 to 445 of the standard 604-page Madani mushaf.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/fatir"><small>Previous · 35</small><b>Fatir</b></a><a class="next" href="/surah/as-saffat"><small>Next · 37</small><b>As-Saffat</b></a></nav>
 </div>
 </main>

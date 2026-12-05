@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-100.png">
 <meta name="keywords" content="Surah Al-&#x27;Adiyat, Al-&#x27;Adiyat translation, Surah Al-&#x27;Adiyat English, Surah Al-&#x27;Adiyat Bangla, العاديات, سورة العاديات, সূরা আল-আদিয়াত, Al-Aadiyaat">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Al-'Adiyat", "item": "https://insat.app/surah/al-adiyat"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-'Adiyat", "alternateName": ["العاديات", "সূরা আল-আদিয়াত", "The Courser"], "position": 100, "url": "https://insat.app/surah/al-adiyat", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-'Adiyat (العاديات, সূরা আল-আদিয়াত), surah 100 of the Quran: all 11 ayahs in Arabic with English and Bangla translation. Makki, Juz 30."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-'Adiyat", "alternateName": ["العاديات", "সূরা আল-আদিয়াত", "The Courser"], "position": 100, "url": "https://insat.app/surah/al-adiyat", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-'Adiyat (العاديات, সূরা আল-আদিয়াত), surah 100 of the Quran: all 11 ayahs in Arabic with English and Bangla translation. Makki, Juz 30.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Al-'Adiyat?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-'Adiyat has 11 ayahs (verses). It is surah 100 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Al-'Adiyat revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-'Adiyat is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Al-'Adiyat in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-'Adiyat is in juz 30 of the Quran, on pages 599 to 600 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Al-'Adiyat mean?", "acceptedAnswer": {"@type": "Answer", "text": "Al-'Adiyat (العاديات) means “The Courser”. In Bangla it is called সূরা আল-আদিয়াত."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Al-&#x27;Adiyat</h1>
       <p class="meaning">The Courser</p>
       <p class="bn-name" lang="bn">সূরা আল-আদিয়াত</p>
-      <div class="meta"><span>11 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 30</span><span>Page 599–600</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">العاديات</p>
   </header>
-  <div class="intro"><p><b>Surah Al-&#x27;Adiyat</b> (The Courser, <span lang="ar">العاديات</span>) is surah 100 of the Quran. It has 11 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-আদিয়াত কুরআনের ১০০ নম্বর সূরা। এতে ১১টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Al-&#x27;Adiyat</b> (The Courser, <span lang="ar">العاديات</span>) is surah 100 of the Quran. It has 11 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-আদিয়াত কুরআনের ১০০ নম্বর সূরা। এতে ১১টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>100 of 114</dd></div><div><dt>Ayahs</dt><dd>11</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>30</dd></div><div><dt>Mushaf pages</dt><dd>599–600</dd></div><div><dt>Meaning</dt><dd>The Courser</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -459,6 +475,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="100-11"><a class="ref" href="#100-11" aria-label="Ayah 100:11">100:11</a><p class="ar" lang="ar" dir="rtl">إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌۢ ۝١١</p><p class="en">Indeed, their Lord with them, that Day, is [fully] Acquainted.</p><p class="bn" lang="bn">সেদিন তাদের কি হবে, সে সম্পর্কে তাদের পালনকর্তা সবিশেষ জ্ঞাত।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Al-&#x27;Adiyat</h2><details><summary>How many ayahs are in Surah Al-&#x27;Adiyat?</summary><p>Surah Al-&#x27;Adiyat has 11 ayahs (verses). It is surah 100 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Al-&#x27;Adiyat revealed in Makkah or Madinah?</summary><p>Surah Al-&#x27;Adiyat is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Al-&#x27;Adiyat in?</summary><p>Surah Al-&#x27;Adiyat is in juz 30 of the Quran, on pages 599 to 600 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Al-&#x27;Adiyat mean?</summary><p>Al-&#x27;Adiyat (العاديات) means “The Courser”. In Bangla it is called সূরা আল-আদিয়াত.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/az-zalzalah"><small>Previous · 99</small><b>Az-Zalzalah</b></a><a class="next" href="/surah/al-qariah"><small>Next · 101</small><b>Al-Qari&#x27;ah</b></a></nav>
 </div>
 </main>

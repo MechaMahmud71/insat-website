@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-28.png">
 <meta name="keywords" content="Surah Al-Qasas, Al-Qasas translation, Surah Al-Qasas English, Surah Al-Qasas Bangla, القصص, سورة القصص, সূরা আল-কাসাস, Al-Qasas">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Al-Qasas", "item": "https://insat.app/surah/al-qasas"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Qasas", "alternateName": ["القصص", "সূরা আল-কাসাস", "The Stories"], "position": 28, "url": "https://insat.app/surah/al-qasas", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Qasas (القصص, সূরা আল-কাসাস), surah 28 of the Quran: all 88 ayahs in Arabic with English and Bangla translation. Makki, Juz 20."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Al-Qasas", "alternateName": ["القصص", "সূরা আল-কাসাস", "The Stories"], "position": 28, "url": "https://insat.app/surah/al-qasas", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Al-Qasas (القصص, সূরা আল-কাসাস), surah 28 of the Quran: all 88 ayahs in Arabic with English and Bangla translation. Makki, Juz 20.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Al-Qasas?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Qasas has 88 ayahs (verses). It is surah 28 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Al-Qasas revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Qasas is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Al-Qasas in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Al-Qasas is in juz 20 of the Quran, on pages 385 to 396 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Al-Qasas mean?", "acceptedAnswer": {"@type": "Answer", "text": "Al-Qasas (القصص) means “The Stories”. In Bangla it is called সূরা আল-কাসাস."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Al-Qasas</h1>
       <p class="meaning">The Stories</p>
       <p class="bn-name" lang="bn">সূরা আল-কাসাস</p>
-      <div class="meta"><span>88 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 20</span><span>Page 385–396</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">القصص</p>
   </header>
-  <div class="intro"><p><b>Surah Al-Qasas</b> (The Stories, <span lang="ar">القصص</span>) is surah 28 of the Quran. It has 88 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-কাসাস কুরআনের ২৮ নম্বর সূরা। এতে ৮৮টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Al-Qasas</b> (The Stories, <span lang="ar">القصص</span>) is surah 28 of the Quran. It has 88 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আল-কাসাস কুরআনের ২৮ নম্বর সূরা। এতে ৮৮টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>28 of 114</dd></div><div><dt>Ayahs</dt><dd>88</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>20</dd></div><div><dt>Mushaf pages</dt><dd>385–396</dd></div><div><dt>Meaning</dt><dd>The Stories</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -536,6 +552,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="28-88"><a class="ref" href="#28-88" aria-label="Ayah 28:88">28:88</a><p class="ar" lang="ar" dir="rtl">وَلَا تَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَآ إِلَٰهَ إِلَّا هُوَ كُلُّ شَىْءٍ هَالِكٌ إِلَّا وَجْهَهُۥ لَهُ ٱلْحُكْمُ وَإِلَيْهِ تُرْجَعُونَ ۝٨٨</p><p class="en">And do not invoke with Allah another deity. There is no deity except Him. Everything will be destroyed except His Face. His is the judgement, and to Him you will be returned.</p><p class="bn" lang="bn">আপনি আল্লাহর সাথে অন্য উপাস্যকে আহবান করবেন না। তিনি ব্যতীত অন্য কোন উপাস্য নেই। আল্লাহর সত্তা ব্যতীত সবকিছু ধবংস হবে। বিধান তাঁরই এবং তোমরা তাঁরই কাছে প্রত্যাবর্তিত হবে।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Al-Qasas</h2><details><summary>How many ayahs are in Surah Al-Qasas?</summary><p>Surah Al-Qasas has 88 ayahs (verses). It is surah 28 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Al-Qasas revealed in Makkah or Madinah?</summary><p>Surah Al-Qasas is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Al-Qasas in?</summary><p>Surah Al-Qasas is in juz 20 of the Quran, on pages 385 to 396 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Al-Qasas mean?</summary><p>Al-Qasas (القصص) means “The Stories”. In Bangla it is called সূরা আল-কাসাস.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/an-naml"><small>Previous · 27</small><b>An-Naml</b></a><a class="next" href="/surah/al-ankabut"><small>Next · 29</small><b>Al-&#x27;Ankabut</b></a></nav>
 </div>
 </main>

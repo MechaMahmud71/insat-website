@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-38.png">
 <meta name="keywords" content="Surah Sad, Sad translation, Surah Sad English, Surah Sad Bangla, ص, سورة ص, সূরা সোয়াদ, Saad">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Sad", "item": "https://insat.app/surah/sad"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Sad", "alternateName": ["ص", "সূরা সোয়াদ", "The Letter Sad"], "position": 38, "url": "https://insat.app/surah/sad", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Sad (ص, সূরা সোয়াদ), surah 38 of the Quran: all 88 ayahs in Arabic with English and Bangla translation. Makki, Juz 23."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Sad", "alternateName": ["ص", "সূরা সোয়াদ", "The Letter Sad"], "position": 38, "url": "https://insat.app/surah/sad", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Sad (ص, সূরা সোয়াদ), surah 38 of the Quran: all 88 ayahs in Arabic with English and Bangla translation. Makki, Juz 23.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Sad?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Sad has 88 ayahs (verses). It is surah 38 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Sad revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Sad is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Sad in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Sad is in juz 23 of the Quran, on pages 453 to 458 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Sad mean?", "acceptedAnswer": {"@type": "Answer", "text": "Sad (ص) means “The Letter Sad”. In Bangla it is called সূরা সোয়াদ."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Sad</h1>
       <p class="meaning">The Letter Sad</p>
       <p class="bn-name" lang="bn">সূরা সোয়াদ</p>
-      <div class="meta"><span>88 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 23</span><span>Page 453–458</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">ص</p>
   </header>
-  <div class="intro"><p><b>Surah Sad</b> (The Letter Sad, <span lang="ar">ص</span>) is surah 38 of the Quran. It has 88 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা সোয়াদ কুরআনের ৩৮ নম্বর সূরা। এতে ৮৮টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Sad</b> (The Letter Sad, <span lang="ar">ص</span>) is surah 38 of the Quran. It has 88 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা সোয়াদ কুরআনের ৩৮ নম্বর সূরা। এতে ৮৮টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>38 of 114</dd></div><div><dt>Ayahs</dt><dd>88</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>23</dd></div><div><dt>Mushaf pages</dt><dd>453–458</dd></div><div><dt>Meaning</dt><dd>The Letter Sad</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -536,6 +552,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="38-88"><a class="ref" href="#38-88" aria-label="Ayah 38:88">38:88</a><p class="ar" lang="ar" dir="rtl">وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينٍۭ ۝٨٨</p><p class="en">And you will surely know [the truth of] its information after a time.&quot;</p><p class="bn" lang="bn">তোমরা কিছু কাল পরে এর সংবাদ অবশ্যই জানতে পারবে।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Sad</h2><details><summary>How many ayahs are in Surah Sad?</summary><p>Surah Sad has 88 ayahs (verses). It is surah 38 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Sad revealed in Makkah or Madinah?</summary><p>Surah Sad is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Sad in?</summary><p>Surah Sad is in juz 23 of the Quran, on pages 453 to 458 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Sad mean?</summary><p>Sad (ص) means “The Letter Sad”. In Bangla it is called সূরা সোয়াদ.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/as-saffat"><small>Previous · 37</small><b>As-Saffat</b></a><a class="next" href="/surah/az-zumar"><small>Next · 39</small><b>Az-Zumar</b></a></nav>
 </div>
 </main>

@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-10.png">
 <meta name="keywords" content="Surah Yunus, Yunus translation, Surah Yunus English, Surah Yunus Bangla, يونس, سورة يونس, সূরা ইউনুস, Yunus">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah Yunus", "item": "https://insat.app/surah/yunus"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Yunus", "alternateName": ["يونس", "সূরা ইউনুস", "Jonah"], "position": 10, "url": "https://insat.app/surah/yunus", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Yunus (يونس, সূরা ইউনুস), surah 10 of the Quran: all 109 ayahs in Arabic with English and Bangla translation. Makki, Juz 11."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah Yunus", "alternateName": ["يونس", "সূরা ইউনুস", "Jonah"], "position": 10, "url": "https://insat.app/surah/yunus", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah Yunus (يونس, সূরা ইউনুস), surah 10 of the Quran: all 109 ayahs in Arabic with English and Bangla translation. Makki, Juz 11.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah Yunus?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Yunus has 109 ayahs (verses). It is surah 10 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah Yunus revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Yunus is a Makki surah: it was revealed in Makkah."}}, {"@type": "Question", "name": "Which juz is Surah Yunus in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah Yunus is in juz 11 of the Quran, on pages 208 to 221 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does Yunus mean?", "acceptedAnswer": {"@type": "Answer", "text": "Yunus (يونس) means “Jonah”. In Bangla it is called সূরা ইউনুস."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah Yunus</h1>
       <p class="meaning">Jonah</p>
       <p class="bn-name" lang="bn">সূরা ইউনুস</p>
-      <div class="meta"><span>109 ayahs</span><span>Makki · revealed in Makkah</span><span>Juz 11</span><span>Page 208–221</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">يونس</p>
   </header>
-  <div class="intro"><p><b>Surah Yunus</b> (Jonah, <span lang="ar">يونس</span>) is surah 10 of the Quran. It has 109 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা ইউনুস কুরআনের ১০ নম্বর সূরা। এতে ১০৯টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah Yunus</b> (Jonah, <span lang="ar">يونس</span>) is surah 10 of the Quran. It has 109 ayahs and was revealed in Makkah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা ইউনুস কুরআনের ১০ নম্বর সূরা। এতে ১০৯টি আয়াত আছে, মক্কায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>10 of 114</dd></div><div><dt>Ayahs</dt><dd>109</dd></div><div><dt>Revealed in</dt><dd>Makkah (Makki)</dd></div><div><dt>Juz</dt><dd>11</dd></div><div><dt>Mushaf pages</dt><dd>208–221</dd></div><div><dt>Meaning</dt><dd>Jonah</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -557,6 +573,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="10-109"><a class="ref" href="#10-109" aria-label="Ayah 10:109">10:109</a><p class="ar" lang="ar" dir="rtl">وَٱتَّبِعْ مَا يُوحَىٰٓ إِلَيْكَ وَٱصْبِرْ حَتَّىٰ يَحْكُمَ ٱللَّهُ وَهُوَ خَيْرُ ٱلْحَٰكِمِينَ ۝١٠٩</p><p class="en">And follow what is revealed to you, [O Muhammad], and be patient until Allah will judge. And He is the best of judges.</p><p class="bn" lang="bn">আর তুমি চল সে অনুযায়ী যেমন নির্দেশ আসে তোমার প্রতি এবং সবর কর, যতক্ষণ না ফয়সালা করেন আল্লাহ। বস্তুতঃ তিনি হচ্ছেন সর্বোত্তম ফয়সালাকারী।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah Yunus</h2><details><summary>How many ayahs are in Surah Yunus?</summary><p>Surah Yunus has 109 ayahs (verses). It is surah 10 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah Yunus revealed in Makkah or Madinah?</summary><p>Surah Yunus is a Makki surah: it was revealed in Makkah.</p></details><details><summary>Which juz is Surah Yunus in?</summary><p>Surah Yunus is in juz 11 of the Quran, on pages 208 to 221 of the standard 604-page Madani mushaf.</p></details><details><summary>What does Yunus mean?</summary><p>Yunus (يونس) means “Jonah”. In Bangla it is called সূরা ইউনুস.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/at-tawbah"><small>Previous · 9</small><b>At-Tawbah</b></a><a class="next" href="/surah/hud"><small>Next · 11</small><b>Hud</b></a></nav>
 </div>
 </main>

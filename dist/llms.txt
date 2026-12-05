@@ -1,0 +1,138 @@
+# Insat
+
+> Insat is a free app for Android and iPhone that names the surah and ayah of the Quran being recited, in a Reel, a Short, a mosque or on TV, and follows the recitation. No ads, no subscription. This site also has every surah of the Quran in Arabic with English and Bangla translations.
+
+Key facts:
+- Platforms: Android 10+ and iOS 16.1+
+- Price: free; no ads, no subscription, no in-app purchases
+- Android hears sound from other apps (Reels, Shorts) and the microphone; iPhone uses the microphone
+- Recognition runs on the phone; audio is never recorded or uploaded; works offline
+- Interface languages: English, Bangla, Arabic
+- Translations: Saheeh International (English), Muhiuddin Khan (Bangla)
+- Contact: info@insat.app
+
+## The app
+- [Insat home](https://insat.app/): what the app does, how it listens, FAQ
+- [Privacy policy](https://insat.app/privacy): what the app sends (usage and error reports to Firebase) and what stays on the phone
+
+## The Quran
+- [All 114 surahs](https://insat.app/surah/): list with names in English, Arabic and Bangla
+- [Ayatul Kursi](https://insat.app/ayatul-kursi): Al-Baqarah 2:255 in Arabic, English and Bangla
+- [Surah Al-Fatihah](https://insat.app/surah/al-fatihah): surah 1, الفاتحة, "The Opening", 7 ayahs, Makki
+- [Surah Al-Baqarah](https://insat.app/surah/al-baqarah): surah 2, البقرة, "The Cow", 286 ayahs, Madani
+- [Surah Ali 'Imran](https://insat.app/surah/ali-imran): surah 3, آل عمران, "Family of Imran", 200 ayahs, Madani
+- [Surah An-Nisa](https://insat.app/surah/an-nisa): surah 4, النساء, "The Women", 176 ayahs, Madani
+- [Surah Al-Ma'idah](https://insat.app/surah/al-maidah): surah 5, المائدة, "The Table Spread", 120 ayahs, Madani
+- [Surah Al-An'am](https://insat.app/surah/al-anam): surah 6, الأنعام, "The Cattle", 165 ayahs, Makki
+- [Surah Al-A'raf](https://insat.app/surah/al-araf): surah 7, الأعراف, "The Heights", 206 ayahs, Makki
+- [Surah Al-Anfal](https://insat.app/surah/al-anfal): surah 8, الأنفال, "The Spoils of War", 75 ayahs, Madani
+- [Surah At-Tawbah](https://insat.app/surah/at-tawbah): surah 9, التوبة, "The Repentance", 129 ayahs, Madani
+- [Surah Yunus](https://insat.app/surah/yunus): surah 10, يونس, "Jonah", 109 ayahs, Makki
+- [Surah Hud](https://insat.app/surah/hud): surah 11, هود, "Hud", 123 ayahs, Makki
+- [Surah Yusuf](https://insat.app/surah/yusuf): surah 12, يوسف, "Joseph", 111 ayahs, Makki
+- [Surah Ar-Ra'd](https://insat.app/surah/ar-rad): surah 13, الرعد, "The Thunder", 43 ayahs, Madani
+- [Surah Ibrahim](https://insat.app/surah/ibrahim): surah 14, ابراهيم, "Abraham", 52 ayahs, Makki
+- [Surah Al-Hijr](https://insat.app/surah/al-hijr): surah 15, الحجر, "The Rocky Tract", 99 ayahs, Makki
+- [Surah An-Nahl](https://insat.app/surah/an-nahl): surah 16, النحل, "The Bee", 128 ayahs, Makki
+- [Surah Al-Isra](https://insat.app/surah/al-isra): surah 17, الإسراء, "The Night Journey", 111 ayahs, Makki
+- [Surah Al-Kahf](https://insat.app/surah/al-kahf): surah 18, الكهف, "The Cave", 110 ayahs, Makki
+- [Surah Maryam](https://insat.app/surah/maryam): surah 19, مريم, "Mary", 98 ayahs, Makki
+- [Surah Taha](https://insat.app/surah/taha): surah 20, طه, "Ta-Ha", 135 ayahs, Makki
+- [Surah Al-Anbya](https://insat.app/surah/al-anbya): surah 21, الأنبياء, "The Prophets", 112 ayahs, Makki
+- [Surah Al-Hajj](https://insat.app/surah/al-hajj): surah 22, الحج, "The Pilgrimage", 78 ayahs, Madani
+- [Surah Al-Mu'minun](https://insat.app/surah/al-muminun): surah 23, المؤمنون, "The Believers", 118 ayahs, Makki
+- [Surah An-Nur](https://insat.app/surah/an-nur): surah 24, النور, "The Light", 64 ayahs, Madani
+- [Surah Al-Furqan](https://insat.app/surah/al-furqan): surah 25, الفرقان, "The Criterion", 77 ayahs, Makki
+- [Surah Ash-Shu'ara](https://insat.app/surah/ash-shuara): surah 26, الشعراء, "The Poets", 227 ayahs, Makki
+- [Surah An-Naml](https://insat.app/surah/an-naml): surah 27, النمل, "The Ant", 93 ayahs, Makki
+- [Surah Al-Qasas](https://insat.app/surah/al-qasas): surah 28, القصص, "The Stories", 88 ayahs, Makki
+- [Surah Al-'Ankabut](https://insat.app/surah/al-ankabut): surah 29, العنكبوت, "The Spider", 69 ayahs, Makki
+- [Surah Ar-Rum](https://insat.app/surah/ar-rum): surah 30, الروم, "The Romans", 60 ayahs, Makki
+- [Surah Luqman](https://insat.app/surah/luqman): surah 31, لقمان, "Luqman", 34 ayahs, Makki
+- [Surah As-Sajdah](https://insat.app/surah/as-sajdah): surah 32, السجدة, "The Prostration", 30 ayahs, Makki
+- [Surah Al-Ahzab](https://insat.app/surah/al-ahzab): surah 33, الأحزاب, "The Combined Forces", 73 ayahs, Madani
+- [Surah Saba](https://insat.app/surah/saba): surah 34, سبإ, "Sheba", 54 ayahs, Makki
+- [Surah Fatir](https://insat.app/surah/fatir): surah 35, فاطر, "Originator", 45 ayahs, Makki
+- [Surah Ya-Sin](https://insat.app/surah/ya-sin): surah 36, يس, "Ya Sin", 83 ayahs, Makki
+- [Surah As-Saffat](https://insat.app/surah/as-saffat): surah 37, الصافات, "Those Who Set the Ranks", 182 ayahs, Makki
+- [Surah Sad](https://insat.app/surah/sad): surah 38, ص, "The Letter Sad", 88 ayahs, Makki
+- [Surah Az-Zumar](https://insat.app/surah/az-zumar): surah 39, الزمر, "The Troops", 75 ayahs, Makki
+- [Surah Ghafir](https://insat.app/surah/ghafir): surah 40, غافر, "The Forgiver", 85 ayahs, Makki
+- [Surah Fussilat](https://insat.app/surah/fussilat): surah 41, فصلت, "Explained in Detail", 54 ayahs, Makki
+- [Surah Ash-Shuraa](https://insat.app/surah/ash-shuraa): surah 42, الشورى, "The Consultation", 53 ayahs, Makki
+- [Surah Az-Zukhruf](https://insat.app/surah/az-zukhruf): surah 43, الزخرف, "The Ornaments of Gold", 89 ayahs, Makki
+- [Surah Ad-Dukhan](https://insat.app/surah/ad-dukhan): surah 44, الدخان, "The Smoke", 59 ayahs, Makki
+- [Surah Al-Jathiyah](https://insat.app/surah/al-jathiyah): surah 45, الجاثية, "The Crouching", 37 ayahs, Makki
+- [Surah Al-Ahqaf](https://insat.app/surah/al-ahqaf): surah 46, الأحقاف, "The Wind-Curved Sandhills", 35 ayahs, Makki
+- [Surah Muhammad](https://insat.app/surah/muhammad): surah 47, محمد, "Muhammad", 38 ayahs, Madani
+- [Surah Al-Fath](https://insat.app/surah/al-fath): surah 48, الفتح, "The Victory", 29 ayahs, Madani
+- [Surah Al-Hujurat](https://insat.app/surah/al-hujurat): surah 49, الحجرات, "The Rooms", 18 ayahs, Madani
+- [Surah Qaf](https://insat.app/surah/qaf): surah 50, ق, "The Letter Qaf", 45 ayahs, Makki
+- [Surah Adh-Dhariyat](https://insat.app/surah/adh-dhariyat): surah 51, الذاريات, "The Winnowing Winds", 60 ayahs, Makki
+- [Surah At-Tur](https://insat.app/surah/at-tur): surah 52, الطور, "The Mount", 49 ayahs, Makki
+- [Surah An-Najm](https://insat.app/surah/an-najm): surah 53, النجم, "The Star", 62 ayahs, Makki
+- [Surah Al-Qamar](https://insat.app/surah/al-qamar): surah 54, القمر, "The Moon", 55 ayahs, Makki
+- [Surah Ar-Rahman](https://insat.app/surah/ar-rahman): surah 55, الرحمن, "The Beneficent", 78 ayahs, Madani
+- [Surah Al-Waqi'ah](https://insat.app/surah/al-waqiah): surah 56, الواقعة, "The Inevitable", 96 ayahs, Makki
+- [Surah Al-Hadid](https://insat.app/surah/al-hadid): surah 57, الحديد, "The Iron", 29 ayahs, Madani
+- [Surah Al-Mujadila](https://insat.app/surah/al-mujadila): surah 58, المجادلة, "The Pleading Woman", 22 ayahs, Madani
+- [Surah Al-Hashr](https://insat.app/surah/al-hashr): surah 59, الحشر, "The Exile", 24 ayahs, Madani
+- [Surah Al-Mumtahanah](https://insat.app/surah/al-mumtahanah): surah 60, الممتحنة, "She That Is to Be Examined", 13 ayahs, Madani
+- [Surah As-Saf](https://insat.app/surah/as-saf): surah 61, الصف, "The Ranks", 14 ayahs, Madani
+- [Surah Al-Jumu'ah](https://insat.app/surah/al-jumuah): surah 62, الجمعة, "The Congregation, Friday", 11 ayahs, Madani
+- [Surah Al-Munafiqun](https://insat.app/surah/al-munafiqun): surah 63, المنافقون, "The Hypocrites", 11 ayahs, Madani
+- [Surah At-Taghabun](https://insat.app/surah/at-taghabun): surah 64, التغابن, "The Mutual Disillusion", 18 ayahs, Madani
+- [Surah At-Talaq](https://insat.app/surah/at-talaq): surah 65, الطلاق, "The Divorce", 12 ayahs, Madani
+- [Surah At-Tahrim](https://insat.app/surah/at-tahrim): surah 66, التحريم, "The Prohibition", 12 ayahs, Madani
+- [Surah Al-Mulk](https://insat.app/surah/al-mulk): surah 67, الملك, "The Sovereignty", 30 ayahs, Makki
+- [Surah Al-Qalam](https://insat.app/surah/al-qalam): surah 68, القلم, "The Pen", 52 ayahs, Makki
+- [Surah Al-Haqqah](https://insat.app/surah/al-haqqah): surah 69, الحاقة, "The Reality", 52 ayahs, Makki
+- [Surah Al-Ma'arij](https://insat.app/surah/al-maarij): surah 70, المعارج, "The Ascending Stairways", 44 ayahs, Makki
+- [Surah Nuh](https://insat.app/surah/nuh): surah 71, نوح, "Noah", 28 ayahs, Makki
+- [Surah Al-Jinn](https://insat.app/surah/al-jinn): surah 72, الجن, "The Jinn", 28 ayahs, Makki
+- [Surah Al-Muzzammil](https://insat.app/surah/al-muzzammil): surah 73, المزمل, "The Enshrouded One", 20 ayahs, Makki
+- [Surah Al-Muddaththir](https://insat.app/surah/al-muddaththir): surah 74, المدثر, "The Cloaked One", 56 ayahs, Makki
+- [Surah Al-Qiyamah](https://insat.app/surah/al-qiyamah): surah 75, القيامة, "The Resurrection", 40 ayahs, Makki
+- [Surah Al-Insan](https://insat.app/surah/al-insan): surah 76, الانسان, "The Man", 31 ayahs, Madani
+- [Surah Al-Mursalat](https://insat.app/surah/al-mursalat): surah 77, المرسلات, "The Emissaries", 50 ayahs, Makki
+- [Surah An-Naba](https://insat.app/surah/an-naba): surah 78, النبإ, "The Tidings", 40 ayahs, Makki
+- [Surah An-Nazi'at](https://insat.app/surah/an-naziat): surah 79, النازعات, "Those Who Drag Forth", 46 ayahs, Makki
+- [Surah 'Abasa](https://insat.app/surah/abasa): surah 80, عبس, "He Frowned", 42 ayahs, Makki
+- [Surah At-Takwir](https://insat.app/surah/at-takwir): surah 81, التكوير, "The Overthrowing", 29 ayahs, Makki
+- [Surah Al-Infitar](https://insat.app/surah/al-infitar): surah 82, الإنفطار, "The Cleaving", 19 ayahs, Makki
+- [Surah Al-Mutaffifin](https://insat.app/surah/al-mutaffifin): surah 83, المطففين, "The Defrauding", 36 ayahs, Makki
+- [Surah Al-Inshiqaq](https://insat.app/surah/al-inshiqaq): surah 84, الإنشقاق, "The Sundering", 25 ayahs, Makki
+- [Surah Al-Buruj](https://insat.app/surah/al-buruj): surah 85, البروج, "The Mansions of the Stars", 22 ayahs, Makki
+- [Surah At-Tariq](https://insat.app/surah/at-tariq): surah 86, الطارق, "The Nightcomer", 17 ayahs, Makki
+- [Surah Al-A'la](https://insat.app/surah/al-ala): surah 87, الأعلى, "The Most High", 19 ayahs, Makki
+- [Surah Al-Ghashiyah](https://insat.app/surah/al-ghashiyah): surah 88, الغاشية, "The Overwhelming", 26 ayahs, Makki
+- [Surah Al-Fajr](https://insat.app/surah/al-fajr): surah 89, الفجر, "The Dawn", 30 ayahs, Makki
+- [Surah Al-Balad](https://insat.app/surah/al-balad): surah 90, البلد, "The City", 20 ayahs, Makki
+- [Surah Ash-Shams](https://insat.app/surah/ash-shams): surah 91, الشمس, "The Sun", 15 ayahs, Makki
+- [Surah Al-Layl](https://insat.app/surah/al-layl): surah 92, الليل, "The Night", 21 ayahs, Makki
+- [Surah Ad-Duhaa](https://insat.app/surah/ad-duhaa): surah 93, الضحى, "The Morning Hours", 11 ayahs, Makki
+- [Surah Ash-Sharh](https://insat.app/surah/ash-sharh): surah 94, الشرح, "The Relief", 8 ayahs, Makki
+- [Surah At-Tin](https://insat.app/surah/at-tin): surah 95, التين, "The Fig", 8 ayahs, Makki
+- [Surah Al-'Alaq](https://insat.app/surah/al-alaq): surah 96, العلق, "The Clot", 19 ayahs, Makki
+- [Surah Al-Qadr](https://insat.app/surah/al-qadr): surah 97, القدر, "The Power", 5 ayahs, Makki
+- [Surah Al-Bayyinah](https://insat.app/surah/al-bayyinah): surah 98, البينة, "The Clear Proof", 8 ayahs, Madani
+- [Surah Az-Zalzalah](https://insat.app/surah/az-zalzalah): surah 99, الزلزلة, "The Earthquake", 8 ayahs, Madani
+- [Surah Al-'Adiyat](https://insat.app/surah/al-adiyat): surah 100, العاديات, "The Courser", 11 ayahs, Makki
+- [Surah Al-Qari'ah](https://insat.app/surah/al-qariah): surah 101, القارعة, "The Calamity", 11 ayahs, Makki
+- [Surah At-Takathur](https://insat.app/surah/at-takathur): surah 102, التكاثر, "The Rivalry in World Increase", 8 ayahs, Makki
+- [Surah Al-'Asr](https://insat.app/surah/al-asr): surah 103, العصر, "The Declining Day", 3 ayahs, Makki
+- [Surah Al-Humazah](https://insat.app/surah/al-humazah): surah 104, الهمزة, "The Traducer", 9 ayahs, Makki
+- [Surah Al-Fil](https://insat.app/surah/al-fil): surah 105, الفيل, "The Elephant", 5 ayahs, Makki
+- [Surah Quraysh](https://insat.app/surah/quraysh): surah 106, قريش, "Quraysh", 4 ayahs, Makki
+- [Surah Al-Ma'un](https://insat.app/surah/al-maun): surah 107, الماعون, "The Small Kindnesses", 7 ayahs, Makki
+- [Surah Al-Kawthar](https://insat.app/surah/al-kawthar): surah 108, الكوثر, "The Abundance", 3 ayahs, Makki
+- [Surah Al-Kafirun](https://insat.app/surah/al-kafirun): surah 109, الكافرون, "The Disbelievers", 6 ayahs, Makki
+- [Surah An-Nasr](https://insat.app/surah/an-nasr): surah 110, النصر, "The Divine Support", 3 ayahs, Madani
+- [Surah Al-Masad](https://insat.app/surah/al-masad): surah 111, المسد, "The Palm Fiber", 5 ayahs, Makki
+- [Surah Al-Ikhlas](https://insat.app/surah/al-ikhlas): surah 112, الإخلاص, "The Sincerity", 4 ayahs, Makki
+- [Surah Al-Falaq](https://insat.app/surah/al-falaq): surah 113, الفلق, "The Daybreak", 5 ayahs, Makki
+- [Surah An-Nas](https://insat.app/surah/an-nas): surah 114, الناس, "Mankind", 6 ayahs, Makki
+
+## Sources
+- Quran text: Tanzil Project (https://tanzil.net), CC BY 3.0
+- Translations: Saheeh International (English), Muhiuddin Khan (Bangla), via Tanzil

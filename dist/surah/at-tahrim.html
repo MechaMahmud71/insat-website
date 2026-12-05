@@ -28,7 +28,8 @@
 <meta name="twitter:image" content="https://insat.app/og/surah-66.png">
 <meta name="keywords" content="Surah At-Tahrim, At-Tahrim translation, Surah At-Tahrim English, Surah At-Tahrim Bangla, التحريم, سورة التحريم, সূরা আত-তাহরীম, At-Tahrim">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insat", "item": "https://insat.app/"}, {"@type": "ListItem", "position": 2, "name": "Quran", "item": "https://insat.app/surah/"}, {"@type": "ListItem", "position": 3, "name": "Surah At-Tahrim", "item": "https://insat.app/surah/at-tahrim"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah At-Tahrim", "alternateName": ["التحريم", "সূরা আত-তাহরীম", "The Prohibition"], "position": 66, "url": "https://insat.app/surah/at-tahrim", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah At-Tahrim (التحريم, সূরা আত-তাহরীম), surah 66 of the Quran: all 12 ayahs in Arabic with English and Bangla translation. Madani, Juz 28."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Surah At-Tahrim", "alternateName": ["التحريم", "সূরা আত-তাহরীম", "The Prohibition"], "position": 66, "url": "https://insat.app/surah/at-tahrim", "inLanguage": ["ar", "en", "bn"], "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"}, "description": "Read Surah At-Tahrim (التحريم, সূরা আত-তাহরীম), surah 66 of the Quran: all 12 ayahs in Arabic with English and Bangla translation. Madani, Juz 28.", "dateModified": "2026-12-05", "publisher": {"@type": "Organization", "name": "Insat", "url": "https://insat.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many ayahs are in Surah At-Tahrim?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Tahrim has 12 ayahs (verses). It is surah 66 of the 114 surahs of the Quran."}}, {"@type": "Question", "name": "Was Surah At-Tahrim revealed in Makkah or Madinah?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Tahrim is a Madani surah: it was revealed in Madinah."}}, {"@type": "Question", "name": "Which juz is Surah At-Tahrim in?", "acceptedAnswer": {"@type": "Answer", "text": "Surah At-Tahrim is in juz 28 of the Quran, on pages 560 to 561 of the standard 604-page Madani mushaf."}}, {"@type": "Question", "name": "What does At-Tahrim mean?", "acceptedAnswer": {"@type": "Answer", "text": "At-Tahrim (التحريم) means “The Prohibition”. In Bangla it is called সূরা আত-তাহরীম."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=El+Messiri:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
@@ -391,6 +392,21 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 .prose table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--text-2); }
 .prose th { color: var(--text); font-weight: 600; }
+
+/* ---- facts tables (home "at a glance", surah quick facts) ---- */
+.facts-wrap { overflow-x: auto; margin-top: 28px; max-width: 880px; }
+.facts-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.facts-table th, .facts-table td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.facts-table th { width: 200px; color: var(--text); font-weight: 600; white-space: nowrap; }
+.facts-table td { color: var(--text-2); }
+@media (max-width: 560px) { .facts-table th { white-space: normal; width: 38%; } }
+.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 32px; padding: 0; }
+.quick div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.quick dt { font-size: 12px; color: var(--text-2); text-transform: uppercase; letter-spacing: .08em; }
+.quick dd { margin: 4px 0 0; font: 600 16px/1.35 var(--display); color: var(--text); font-variant-numeric: tabular-nums; }
+.surah-faq { padding-top: 40px; max-width: 820px; }
+.surah-faq h2 { font-size: 26px; margin-bottom: 8px; }
+.updated-line { font-size: 13px; color: var(--outline); }
 </style>
 </head>
 <body>
@@ -424,11 +440,11 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
       <h1>Surah At-Tahrim</h1>
       <p class="meaning">The Prohibition</p>
       <p class="bn-name" lang="bn">সূরা আত-তাহরীম</p>
-      <div class="meta"><span>12 ayahs</span><span>Madani · revealed in Madinah</span><span>Juz 28</span><span>Page 560–561</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">التحريم</p>
   </header>
-  <div class="intro"><p><b>Surah At-Tahrim</b> (The Prohibition, <span lang="ar">التحريم</span>) is surah 66 of the Quran. It has 12 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আত-তাহরীম কুরআনের ৬৬ নম্বর সূরা। এতে ১২টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p></div>
+  <div class="intro"><p><b>Surah At-Tahrim</b> (The Prohibition, <span lang="ar">التحريم</span>) is surah 66 of the Quran. It has 12 ayahs and was revealed in Madinah. Below is the full surah in Arabic (Uthmani script) with the English translation by Saheeh International and the Bangla translation by Muhiuddin Khan.</p><p class="bn" lang="bn">সূরা আত-তাহরীম কুরআনের ৬৬ নম্বর সূরা। এতে ১২টি আয়াত আছে, মদিনায় অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p><p class="updated-line">Updated 5 December 2026</p></div>
+  <dl class="quick"><div><dt>Surah</dt><dd>66 of 114</dd></div><div><dt>Ayahs</dt><dd>12</dd></div><div><dt>Revealed in</dt><dd>Madinah (Madani)</dd></div><div><dt>Juz</dt><dd>28</dd></div><div><dt>Mushaf pages</dt><dd>560–561</dd></div><div><dt>Meaning</dt><dd>The Prohibition</dd></div></dl>
   <div class="reader-bar">
   <div class="seg" role="group" aria-label="Translations shown">
     <button type="button" data-show="both" aria-pressed="true">English + বাংলা</button>
@@ -460,6 +476,7 @@ body.hide-en .ayah .en, body.hide-bn .ayah .bn { display: none; }
 <li class="ayah" id="66-12"><a class="ref" href="#66-12" aria-label="Ayah 66:12">66:12</a><p class="ar" lang="ar" dir="rtl">وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَٰنِتِينَ ۝١٢</p><p class="en">And [the example of] Mary, the daughter of &#x27;Imran, who guarded her chastity, so We blew into [her garment] through Our angel, and she believed in the words of her Lord and His scriptures and was of the devoutly obedient.</p><p class="bn" lang="bn">আর দৃষ্টান্ত বর্ণনা করেছেন এমরান-তনয়া মরিয়মের, যে তার সতীত্ব বজায় রেখেছিল। অতঃপর আমি তার মধ্যে আমার পক্ষ থেকে জীবন ফুঁকে দিয়েছিলাম এবং সে তার পালনকর্তার বানী ও কিতাবকে সত্যে পরিণত করেছিল। সে ছিল বিনয় প্রকাশকারীনীদের একজন।</p></li>
   </ol>
   
+  <section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah At-Tahrim</h2><details><summary>How many ayahs are in Surah At-Tahrim?</summary><p>Surah At-Tahrim has 12 ayahs (verses). It is surah 66 of the 114 surahs of the Quran.</p></details><details><summary>Was Surah At-Tahrim revealed in Makkah or Madinah?</summary><p>Surah At-Tahrim is a Madani surah: it was revealed in Madinah.</p></details><details><summary>Which juz is Surah At-Tahrim in?</summary><p>Surah At-Tahrim is in juz 28 of the Quran, on pages 560 to 561 of the standard 604-page Madani mushaf.</p></details><details><summary>What does At-Tahrim mean?</summary><p>At-Tahrim (التحريم) means “The Prohibition”. In Bangla it is called সূরা আত-তাহরীম.</p></details></section>
   <nav class="pager" aria-label="Other surahs"><a class="prev" href="/surah/at-talaq"><small>Previous · 65</small><b>At-Talaq</b></a><a class="next" href="/surah/al-mulk"><small>Next · 67</small><b>Al-Mulk</b></a></nav>
 </div>
 </main>

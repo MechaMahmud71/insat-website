@@ -3,6 +3,7 @@
 
     python3 build.py            # dist/ (to host) and preview/ (Artifact preview)
     python3 build.py --og       # also renders the social preview images with Chrome
+    python3 build.py --ping     # after deploying: tells Bing (IndexNow) every page changed
 
 dist/ is the site to deploy, with clean URLs (/surah/al-kahf). Any static host
 works: Cloudflare Pages, Netlify and GitHub Pages serve al-kahf.html at
@@ -34,6 +35,7 @@ APP_STORE_URL = ""                       # App Store link, once the app is live
 GOOGLE_SITE_VERIFICATION = ""            # from Google Search Console, if you verify with a meta tag
 BING_SITE_VERIFICATION = ""              # from Bing Webmaster Tools
 UPDATED = date(2026, 12, 5)              # the privacy policy's date
+INDEXNOW_KEY = "4a03a9a3410c0f70fe489e72ab031caf"  # proves to IndexNow (Bing, Yandex…) that pings come from this site
 
 HERE = Path(__file__).resolve().parent
 BASE = urlparse(SITE_URL).path.rstrip("/")  # "/insat-website" on github.io, "" on a domain of its own
@@ -326,6 +328,20 @@ def breadcrumb_ld(items):
     }
 
 
+def faq_ld(pairs):
+    return {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+
+
+def strip_tags(t: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+
+
+ORG_LD = {"@context": "https://schema.org", "@type": "Organization", "name": "Insat", "url": SITE_URL + "/",
+          "logo": SITE_URL + "/apple-touch-icon.png", "email": CONTACT_EMAIL}
+
+
 def home_page(surahs) -> dict:
     by_n = {s["n"]: s for s in surahs}
     chips = ['<div class="chips">']
@@ -338,6 +354,8 @@ def home_page(surahs) -> dict:
         chips.append(f'<a href="{{{{link:surah/{s["slug"]}}}}}">Surah {html.escape(s["en"])} <span class="ar" lang="ar">{s["ar"]}</span></a>')
     chips.append("</div>")
     body = (SRC / "home.html").read_text(encoding="utf-8").replace("{{popular}}", "\n".join(chips))
+    faqs = [(strip_tags(q), strip_tags(a)) for q, a in
+            re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", body, re.S)]
     description = ("Insat names the surah and ayah being recited, in a Reel, a Short, a mosque or on TV. "
                    "Free for Android and iPhone, with no ads. Audio never leaves your phone.")
     return {
@@ -354,9 +372,12 @@ def home_page(surahs) -> dict:
              "operatingSystem": "Android 10+, iOS 16.1+", "applicationCategory": "ReferenceApplication",
              "inLanguage": ["en", "bn", "ar"], "image": SITE_URL + "/og/home.png",
              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+             "publisher": {"@type": "Organization", "name": "Insat", "url": SITE_URL + "/"},
              **({"installUrl": PLAY_URL} if PLAY_URL else {})},
             {"@context": "https://schema.org", "@type": "WebSite", "name": "Insat", "url": SITE_URL + "/",
-             "inLanguage": ["en", "bn", "ar"]},
+             "inLanguage": ["en", "bn", "ar"], "dateModified": date.today().isoformat()},
+            ORG_LD,
+            faq_ld(faqs),
         ],
     }
 
@@ -436,6 +457,28 @@ def surah_page(s, prev, nxt) -> dict:
                 + (f' Also known as {e(aka)}.' if aka else "") + "</p>")
     intro_bn = (f'<p class="bn" lang="bn">সূরা {s["bn"]} কুরআনের {bn_digits(s["n"])} নম্বর সূরা। এতে {bn_digits(s["count"])}টি আয়াত আছে, '
                 f'{"মক্কায়" if s["type"] == "Makki" else "মদিনায়"} অবতীর্ণ। নিচে আরবি, ইংরেজি ও বাংলা অনুবাদসহ পুরো সূরা।</p>')
+    named = re.sub(r"[^a-z]", "", s["meaning"].lower()) != re.sub(r"[^a-z]", "", s["en"].lower())
+    juz_words = (f'juz {s["juz"][0]}' if s["juz"][0] == s["juz"][1] else f'juz {s["juz"][0]} to {s["juz"][1]}')
+    page_words = (f'page {s["pages"][0]}' if s["pages"][0] == s["pages"][1] else f'pages {s["pages"][0]} to {s["pages"][1]}')
+    faqs = [
+        (f'How many ayahs are in Surah {s["en"]}?',
+         f'Surah {s["en"]} has {s["count"]} ayahs (verses). It is surah {s["n"]} of the 114 surahs of the Quran.'),
+        (f'Was Surah {s["en"]} revealed in Makkah or Madinah?',
+         f'Surah {s["en"]} is a {s["type"]} surah: it was revealed in {s["place"]}.'),
+        (f'Which juz is Surah {s["en"]} in?',
+         f'Surah {s["en"]} is in {juz_words} of the Quran, on {page_words} of the standard 604-page Madani mushaf.'),
+    ]
+    if named:
+        faqs.append((f'What does {s["en"]} mean?',
+                     f'{s["en"]} ({s["ar"]}) means “{s["meaning"]}”. In Bangla it is called সূরা {s["bn"]}.'))
+    quick = (f'<dl class="quick"><div><dt>Surah</dt><dd>{s["n"]} of 114</dd></div>'
+             f'<div><dt>Ayahs</dt><dd>{s["count"]}</dd></div>'
+             f'<div><dt>Revealed in</dt><dd>{s["place"]} ({s["type"]})</dd></div>'
+             f'<div><dt>Juz</dt><dd>{juz.replace("Juz ", "")}</dd></div>'
+             f'<div><dt>Mushaf pages</dt><dd>{pages.replace("Page ", "")}</dd></div>'
+             + (f'<div><dt>Meaning</dt><dd>{e(s["meaning"])}</dd></div>' if named else "") + '</dl>')
+    faq_html = ('<section class="surah-faq faq" aria-labelledby="faq-h"><h2 id="faq-h">About Surah ' + e(s["en"]) + '</h2>'
+                + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs) + "</section>")
     pager = ['<nav class="pager" aria-label="Other surahs">']
     if prev:
         pager.append(f'<a class="prev" href="{{{{link:surah/{prev["slug"]}}}}}"><small>Previous · {prev["n"]}</small><b>{e(prev["en"])}</b></a>')
@@ -451,11 +494,11 @@ def surah_page(s, prev, nxt) -> dict:
       <h1>Surah {e(s["en"])}</h1>
       <p class="meaning">{e(s["meaning"])}</p>
       <p class="bn-name" lang="bn">সূরা {s["bn"]}</p>
-      <div class="meta"><span>{s["count"]} ayahs</span><span>{s["type"]} · revealed in {s["place"]}</span><span>{juz}</span><span>{pages}</span></div>
     </div>
     <p class="ar-name" lang="ar" dir="rtl">{s["ar"]}</p>
   </header>
-  <div class="intro">{intro_en}{intro_bn}</div>
+  <div class="intro">{intro_en}{intro_bn}<p class="updated-line">Updated {date.today().strftime("%-d %B %Y")}</p></div>
+  {quick}
   {READER_BAR.format(note=f"{s['count']} ayahs")}
   {basmala}
   <ol class="ayahs">
@@ -466,6 +509,7 @@ def surah_page(s, prev, nxt) -> dict:
 {rest}
   </ol>
   {cta if not rest else ""}
+  {faq_html}
   {"".join(pager)}
 </div>
 </main>
@@ -488,7 +532,9 @@ def surah_page(s, prev, nxt) -> dict:
              "alternateName": [s["ar"], f'সূরা {s["bn"]}', s["meaning"], *s["aliases"]],
              "position": s["n"], "url": absolute(f'surah/{s["slug"]}'), "inLanguage": ["ar", "en", "bn"],
              "isPartOf": {"@type": "Book", "name": "The Quran", "alternateName": "القرآن الكريم"},
-             "description": description},
+             "description": description, "dateModified": date.today().isoformat(),
+             "publisher": {"@type": "Organization", "name": "Insat", "url": SITE_URL + "/"}},
+            faq_ld(faqs),
         ],
     }
 
@@ -637,6 +683,55 @@ def render_images(surahs, out: Path, work: Path):
     print(f"rendered {len(jobs)} images")
 
 
+# ---- for AI search and indexing ---------------------------------------------------------
+def llms_txt(surahs) -> str:
+    lines = [
+        "# Insat",
+        "",
+        "> Insat is a free app for Android and iPhone that names the surah and ayah of the Quran being recited, "
+        "in a Reel, a Short, a mosque or on TV, and follows the recitation. No ads, no subscription. "
+        "This site also has every surah of the Quran in Arabic with English and Bangla translations.",
+        "",
+        "Key facts:",
+        "- Platforms: Android 10+ and iOS 16.1+",
+        "- Price: free; no ads, no subscription, no in-app purchases",
+        "- Android hears sound from other apps (Reels, Shorts) and the microphone; iPhone uses the microphone",
+        "- Recognition runs on the phone; audio is never recorded or uploaded; works offline",
+        "- Interface languages: English, Bangla, Arabic",
+        "- Translations: Saheeh International (English), Muhiuddin Khan (Bangla)",
+        f"- Contact: {CONTACT_EMAIL}",
+        "",
+        "## The app",
+        f"- [Insat home]({SITE_URL}/): what the app does, how it listens, FAQ",
+        f"- [Privacy policy]({SITE_URL}/privacy): what the app sends (usage and error reports to Firebase) and what stays on the phone",
+        "",
+        "## The Quran",
+        f"- [All 114 surahs]({SITE_URL}/surah/): list with names in English, Arabic and Bangla",
+        f"- [Ayatul Kursi]({SITE_URL}/ayatul-kursi): Al-Baqarah 2:255 in Arabic, English and Bangla",
+    ]
+    for s in surahs:
+        lines.append(f'- [Surah {s["en"]}]({absolute("surah/" + s["slug"])}): surah {s["n"]}, {s["ar"]}, '
+                     f'"{s["meaning"]}", {s["count"]} ayahs, {s["type"]}')
+    lines += ["", "## Sources",
+              "- Quran text: Tanzil Project (https://tanzil.net), CC BY 3.0",
+              "- Translations: Saheeh International (English), Muhiuddin Khan (Bangla), via Tanzil"]
+    return "\n".join(lines) + "\n"
+
+
+def ping_indexnow(urls):
+    import urllib.request
+    host = urlparse(SITE_URL).netloc
+    body = json.dumps({"host": host, "key": INDEXNOW_KEY, "keyLocation": f"{SITE_URL}/{INDEXNOW_KEY}.txt",
+                       "urlList": urls}).encode()
+    req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                 headers={"Content-Type": "application/json; charset=utf-8"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print(f"IndexNow: {r.status} for {len(urls)} URLs")
+    except Exception as ex:
+        print(f"IndexNow failed: {ex}")
+
+
 # ---- main -------------------------------------------------------------------------------
 def main():
     surahs = load()
@@ -675,6 +770,8 @@ def main():
         + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
         + "</urlset>\n", encoding="utf-8")
     (dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
+    (dist / "llms.txt").write_text(llms_txt(surahs), encoding="utf-8")
     (dist / "vercel.json").write_text(json.dumps({"cleanUrls": True, "trailingSlash": False}, indent=2) + "\n")
     (dist / ".nojekyll").write_text("")
     if CUSTOM_DOMAIN:
@@ -686,6 +783,8 @@ def main():
         else:
             print("Chrome not found: social preview images not rendered")
     print(f"built {len(pages)} pages into dist/ and preview/")
+    if "--ping" in sys.argv:
+        ping_indexnow(urls)
 
 
 if __name__ == "__main__":
