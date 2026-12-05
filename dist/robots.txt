@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mechamahmud71.github.io/insat-website/sitemap.xml
+Sitemap: https://insat.app/sitemap.xml
