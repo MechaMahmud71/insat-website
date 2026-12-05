@@ -28,7 +28,7 @@ from urllib.parse import urlparse
 SITE_URL = "https://insat.app"  # the live address, no trailing slash
 # For your own domain: set SITE_URL = "https://insat.app" and CUSTOM_DOMAIN = "insat.app", then point the DNS at GitHub Pages.
 CUSTOM_DOMAIN = "insat.app"
-CONTACT_EMAIL = "privacy@insat.app"      # shown in the privacy policy
+CONTACT_EMAIL = "info@insat.app"      # shown in the privacy policy
 PLAY_URL = ""                            # Google Play link, once the app is live
 APP_STORE_URL = ""                       # App Store link, once the app is live
 GOOGLE_SITE_VERIFICATION = ""            # from Google Search Console, if you verify with a meta tag
